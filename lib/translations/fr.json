@@ -1,0 +1,144 @@
+{
+  "footer": {
+    "text": "Conçu et développé par Hoang Dang Dao."
+  },
+  "nav": {
+    "about": "À propos",
+    "contact": "Contact",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "skills": "Compétences"
+  },
+  "section": {
+    "hero": {
+      "name": "Hoang Dang Dao",
+      "body": "Création d'applications web haute performance et de systèmes intelligents. Spécialisé dans le design responsive, les backends robustes et les interfaces utilisateur élégantes.",
+      "title": "Hero",
+      "greeting": "Bonjour, je suis",
+      "subtitle": "Développeur Full-stack",
+      "cv": "Télécharger CV",
+      "roles": "Ingénieur Full Stack|Architecte de Solutions IA|Spécialiste UI Interactive|Créateur de Systèmes Créatifs"
+    },
+    "contact": {
+      "body": "Have a project in mind or just want to say hi? Drop me a message.",
+      "send": "Send Message",
+      "title": "Contact"
+    },
+    "experience": {
+      "title": "Experience",
+      "data": {
+        "1": {
+          "company": "TechCorp Solutions",
+          "role": "Ingénieur Principal en Solutions",
+          "description": "Direction de l'architecture et du développement d'applications web d'entreprise. Encadrement des développeurs juniors, prise de décisions techniques et livraison de solutions full-stack évolutives."
+        },
+        "2": {
+          "company": "Digital Dynamics",
+          "role": "Développeur Full Stack",
+          "description": "Développement et maintenance de plusieurs applications web destinées aux clients. Implémentation d'API RESTful, optimisation des requêtes de base de données et création de composants d'interface utilisateur responsives."
+        },
+        "3": {
+          "company": "StartUp Labs",
+          "role": "Développeur Frontend",
+          "description": "Création d'interfaces utilisateur interactives pour des produits SaaS. Collaboration avec les designers pour implémenter des mises en page responsives pixel-parfaites et des animations fluides."
+        },
+        "4": {
+          "company": "WebAgency Pro",
+          "role": "Développeur Junior",
+          "description": "Contribution à divers projets web allant des plateformes e-commerce aux sites web d'entreprise. Acquisition de solides bases en HTML, CSS, JavaScript et PHP."
+        }
+      }
+    },
+    "projects": {
+      "coming": "More coming soon...",
+      "title": "Projects",
+      "data": {
+        "1": {
+          "title": "CloudSync Dashboard",
+          "description": "Un tableau de bord de surveillance cloud en temps réel avec des métriques en direct, la gestion des alertes et des visualisations de données interactives pour les équipes DevOps."
+        },
+        "2": {
+          "title": "AI Content Studio",
+          "description": "Une plateforme de génération de contenu alimentée par l'IA avec support multi-modèle, édition collaborative et flux de publication automatisés."
+        },
+        "3": {
+          "title": "E-Commerce Engine",
+          "description": "Un backend e-commerce headless avec gestion des produits, traitement des paiements, suivi des stocks et un panneau d'analyse des marchands."
+        },
+        "4": {
+          "title": "DevFlow CLI",
+          "description": "Un outil CLI de productivité pour développeurs qui automatise les workflows git, le scaffolding de projets et les pipelines de déploiement avec des plugins personnalisables."
+        },
+        "5": {
+          "title": "PixelForge",
+          "description": "Un éditeur d'images basé sur le navigateur avec prise en charge des calques, collaboration en temps réel et filtres accélérés par GPU utilisant WebGPU."
+        }
+      }
+    },
+    "skills": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "title": "Skills",
+      "tools": "Tools & DevOps"
+    },
+    "about": {
+      "title": "À propos de moi",
+      "name": "Hoang Dang Dao",
+      "text1": "Je suis Hoang Dang Dao, un ingénieur logiciel dédié à la création d'expériences numériques fluides. Avec une base solide en architecture full-stack et en design interactif, je me spécialise dans la combinaison d'une logique robuste avec des interfaces utilisateur soignées.",
+      "text2": "Mon approche allie la précision technique à l'esthétique du design moderne, garantissant que chaque ligne de code se traduit par une expérience rapide, intuitive et accessible pour l'utilisateur. Je suis toujours à la recherche de défis à l'intersection de la technologie web et des systèmes intelligents.",
+      "role": "Rôle actuel",
+      "role_val": "Lead Solutions Engineer",
+      "location": "Localisation",
+      "location_val": "Vietnam / À distance",
+      "status": "Statut",
+      "status_val": "Ouvert à la collaboration"
+    }
+  },
+  "site": {
+    "logo": "HOANG DANG DAO",
+    "name": "Dang Dao",
+    "tagline": "Développeur full-stack créant des expériences numériques",
+    "title": "Dang Dao — Portfolio"
+  },
+  "theme": {
+    "dark": "Sombre",
+    "label": "Thème",
+    "light": "Clair",
+    "system": "Système"
+  },
+  "ui": {
+    "button": {
+      "ghost": "Fantôme",
+      "primary": "Primaire",
+      "secondary": "Secondaire"
+    },
+    "link": {
+      "button": "Lien bouton",
+      "muted": "Lien atténué",
+      "primary": "Lien principal"
+    },
+    "section": "ui components",
+    "scroll": "Défiler"
+  },
+  "contact": {
+    "title": "Me contacter",
+    "subtitle": "Vous avez un projet en tête ou vous voulez simplement dire bonjour ? Envoyez-moi un message.",
+    "form": {
+      "name": "Nom",
+      "email": "E-mail",
+      "subject": "Sujet",
+      "message": "Message",
+      "sending": "Envoi en cours",
+      "send": "Envoyer",
+      "success": "Message envoyé avec succès !",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    },
+    "info": {
+      "title": "Coordonnées",
+      "text": "N'hésitez pas à me contacter via l'un des canaux ci-dessous.",
+      "email": "E-mail",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
+  }
+}

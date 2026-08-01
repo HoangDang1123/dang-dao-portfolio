@@ -1,0 +1,144 @@
+{
+  "footer": {
+    "text": "Designed & entwickelt von Hoang Dang Dao."
+  },
+  "nav": {
+    "about": "Über mich",
+    "contact": "Kontakt",
+    "experience": "Erfahrung",
+    "projects": "Projekte",
+    "skills": "Fähigkeiten"
+  },
+  "section": {
+    "hero": {
+      "name": "Hoang Dang Dao",
+      "body": "Entwicklung leistungsstarker Webanwendungen und intelligenter Systeme. Spezialisiert auf responsives Design, robuste Backends und elegante Benutzeroberflächen.",
+      "title": "Hero",
+      "greeting": "Hallo, ich bin",
+      "subtitle": "Full-stack Entwickler",
+      "cv": "Lebenslauf herunterladen",
+      "roles": "Full-Stack-Ingenieur|KI-Lösungsarchitekt|Spezialist für interaktive UI|Kreativer Systementwickler"
+    },
+    "contact": {
+      "body": "Have a project in mind or just want to say hi? Drop me a message.",
+      "send": "Send Message",
+      "title": "Contact"
+    },
+    "experience": {
+      "title": "Experience",
+      "data": {
+        "1": {
+          "company": "TechCorp Solutions",
+          "role": "Leitender Lösungsingenieur",
+          "description": "Leitung der Architektur und Entwicklung von Unternehmens-Webanwendungen. Betreuung von Juniorenentwicklern, technische Entscheidungsfindung und Bereitstellung skalierbarer Full-Stack-Lösungen."
+        },
+        "2": {
+          "company": "Digital Dynamics",
+          "role": "Full-Stack-Entwickler",
+          "description": "Entwicklung und Wartung mehrerer kundenorientierter Webanwendungen. Implementierung von RESTful-APIs, Optimierung von Datenbankabfragen und Erstellung responsiver UI-Komponenten."
+        },
+        "3": {
+          "company": "StartUp Labs",
+          "role": "Frontend-Entwickler",
+          "description": "Erstellung interaktiver Benutzeroberflächen für SaaS-Produkte. Zusammenarbeit mit Designern zur Umsetzung pixelgenauer responsiver Layouts und flüssiger Animationen."
+        },
+        "4": {
+          "company": "WebAgency Pro",
+          "role": "Juniorentwickler",
+          "description": "Mitarbeit an verschiedenen Webprojekten, von E-Commerce-Plattformen bis hin zu Unternehmenswebsites. Erlangung fundierter Grundkenntnisse in HTML, CSS, JavaScript und PHP."
+        }
+      }
+    },
+    "projects": {
+      "coming": "More coming soon...",
+      "title": "Projects",
+      "data": {
+        "1": {
+          "title": "CloudSync Dashboard",
+          "description": "Ein Echtzeit-Cloud-Überwachungsdashboard mit Live-Metriken, Alarmverwaltung und interaktiven Datenvisualisierungen für DevOps-Teams."
+        },
+        "2": {
+          "title": "AI Content Studio",
+          "description": "Eine KI-gestützte Content-Generierungsplattform mit Multi-Modell-Unterstützung, kollaborativer Bearbeitung und automatisierten Publishing-Workflows."
+        },
+        "3": {
+          "title": "E-Commerce Engine",
+          "description": "Ein Headless-E-Commerce-Backend mit Produktverwaltung, Zahlungsabwicklung, Bestandsverfolgung und einem Händleranalyse-Panel."
+        },
+        "4": {
+          "title": "DevFlow CLI",
+          "description": "Ein CLI-Tool für die Entwicklerproduktivität, das Git-Workflows, Projektgerüste und Bereitstellungspipelines mit anpassbaren Plugins automatisiert."
+        },
+        "5": {
+          "title": "PixelForge",
+          "description": "Ein browserbasierter Bildeditor mit Ebenenunterstützung, Echtzeit-Zusammenarbeit und GPU-beschleunigten Filtern mittels WebGPU."
+        }
+      }
+    },
+    "skills": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "title": "Skills",
+      "tools": "Tools & DevOps"
+    },
+    "about": {
+      "title": "Über mich",
+      "name": "Hoang Dang Dao",
+      "text1": "Ich bin Hoang Dang Dao, ein Softwareentwickler, der sich dem Aufbau nahtloser digitaler Erlebnisse verschrieben hat. Mit einem starken Fundament in Full-Stack-Architektur und interaktivem Design spezialisiere ich mich auf die Kombination von robuster Logik mit polierten Benutzeroberflächen.",
+      "text2": "Mein Ansatz verbindet technische Präzision mit moderner Designästhetik und stellt sicher, dass sich jede Zeile Code in eine schnelle, intuitive und zugängliche Erfahrung für den Benutzer übersetzt. Ich bin stets auf der Suche nach Herausforderungen an der Schnittstelle von Webtechnologie und intelligenten Systemen.",
+      "role": "Aktuelle Rolle",
+      "role_val": "Lead Solutions Engineer",
+      "location": "Standort",
+      "location_val": "Vietnam / Remote",
+      "status": "Status",
+      "status_val": "Offen für Zusammenarbeit"
+    }
+  },
+  "site": {
+    "logo": "HOANG DANG DAO",
+    "name": "Dang Dao",
+    "tagline": "Full-Stack-Entwickler, der digitale Erlebnisse schafft",
+    "title": "Dang Dao — Portfolio"
+  },
+  "theme": {
+    "dark": "Dunkel",
+    "label": "Design",
+    "light": "Hell",
+    "system": "System"
+  },
+  "ui": {
+    "button": {
+      "ghost": "Geist",
+      "primary": "Primär",
+      "secondary": "Sekundär"
+    },
+    "link": {
+      "button": "Link-Button",
+      "muted": "Link (gedämpft)",
+      "primary": "Link (primär)"
+    },
+    "section": "ui components",
+    "scroll": "Scrollen"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Haben Sie ein Projekt im Kopf oder möchten Sie einfach Hallo sagen? Schreiben Sie mir.",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "sending": "Wird gesendet",
+      "send": "Nachricht senden",
+      "success": "Nachricht erfolgreich gesendet!",
+      "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    },
+    "info": {
+      "title": "Kontaktinformationen",
+      "text": "Kontaktieren Sie mich gerne über einen der folgenden Kanäle.",
+      "email": "E-Mail",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
+  }
+}

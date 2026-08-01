@@ -1,0 +1,33 @@
+'use client'
+
+import Image from 'next/image'
+import { useLanguage } from '@/hooks/useLanguage'
+
+export function Footer() {
+  const { t } = useLanguage()
+
+  return (
+    <footer className="border-t border-[var(--neon-border)] bg-[var(--bg)]/70 transition-colors duration-300 pt-footer pb-12">
+      <div className="mx-auto flex flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-footer lg:px-8">
+
+        <button className="flex cursor-pointer items-center gap-2 border-none bg-transparent text-left outline-none focus:text-[var(--neon)]" type="button">
+          <Image
+            src="/portrait-logo.svg"
+            alt="Dang Dao portrait"
+            width={28}
+            height={28}
+            className="h-7 w-7 shrink-0"
+          />
+          <span className="font-display text-xs font-semibold uppercase tracking-tight text-[var(--muted)]">
+            Hoang Dang Dao
+          </span>
+        </button>
+
+        <p className="text-center font-mono text-[10px] text-[var(--muted)] sm:text-xs">
+          {t('footer.text')} © 2026. All rights reserved.
+        </p>
+
+      </div>
+    </footer >
+  )
+}

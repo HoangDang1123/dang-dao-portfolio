@@ -1,0 +1,143 @@
+{
+  "footer": {
+    "text": "由 Hoang Dang Dao 設計與構建。"
+  },
+  "nav": {
+    "about": "關於",
+    "contact": "聯絡",
+    "experience": "經歷",
+    "projects": "專案",
+    "skills": "技能"
+  },
+  "section": {
+    "hero": {
+      "name": "Hoang Dang Dao",
+      "body": "打造高性能 Web 應用和智能系統。專注於響應式設計、強大的後端和優雅的用戶界面。",
+      "title": "Hero",
+      "greeting": "你好，我是",
+      "subtitle": "全棧開發者",
+      "cv": "下載履歷",
+      "roles": "全棧工程師|AI 解決方案架構師|互動式 UI 專家|創意系統構建者"
+    },
+    "contact": {
+      "body": "Have a project in mind or just want to say hi? Drop me a message.",
+      "send": "Send Message",
+      "title": "Contact"
+    },
+    "experience": {
+      "title": "Experience",
+      "data": {
+        "1": {
+          "company": "TechCorp Solutions",
+          "role": "首席解決方案工程師",
+          "description": "領導企業級Web應用的架構與開發。指導初級開發者，推動技術決策，交付可擴展的全棧解決方案。"
+        },
+        "2": {
+          "company": "Digital Dynamics",
+          "role": "全棧開發工程師",
+          "description": "開發和維護多個面向客戶的Web應用。實現RESTful API，優化資料庫查詢，構建響應式UI元件。"
+        },
+        "3": {
+          "company": "StartUp Labs",
+          "role": "前端開發工程師",
+          "description": "為SaaS產品構建互動式使用者介面。與設計師合作實現像素級完美的響應式佈局和流暢動畫。"
+        },
+        "4": {
+          "company": "WebAgency Pro",
+          "role": "初級開發工程師",
+          "description": "參與從電商平臺到企業網站的各類Web專案。在HTML、CSS、JavaScript和PHP方面打下堅實基礎。"
+        }
+      }
+    },
+    "projects": {
+      "coming": "More coming soon...",
+      "title": "Projects",
+      "data": {
+        "1": {
+          "title": "CloudSync Dashboard",
+          "description": "面向DevOps團隊的即時雲監控儀表板，提供即時指標、警報管理和互動式資料視覺化。"
+        },
+        "2": {
+          "title": "AI Content Studio",
+          "description": "一款AI驅動的內容生成平臺，支援多模型、協作編輯和自動化發布工作流。"
+        },
+        "3": {
+          "title": "E-Commerce Engine",
+          "description": "無頭電商後端，包含產品管理、付款處理、庫存追蹤和商家分析面板。"
+        },
+        "4": {
+          "title": "DevFlow CLI",
+          "description": "一款開發者生產力CLI工具，透過可自訂外掛程式自動化git工作流、專案腳手架和部署流水線。"
+        },
+        "5": {
+          "title": "PixelForge",
+          "description": "基於瀏覽器的影像編輯器，支援圖層、即時協作以及使用WebGPU的GPU加速濾鏡。"
+        }
+      }
+    },
+    "skills": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "title": "Skills",
+      "tools": "Tools & DevOps"
+    },
+    "about": {
+      "title": "關於我",
+      "text1": "我是 Hoang Dang Dao，一名致力於構建無縫數位體驗的軟體工程師。憑藉紮實的全棧架構和互動設計基礎，我專注於將強大的邏輯與精美的使用者介面相結合。",
+      "text2": "我的方法將技術的精確性與現代設計美學相融合，確保每一行程式碼都能為使用者帶來快速、直觀且易於存取的體驗。我始終在尋找網路技術與智慧系統交叉領域的挑戰。",
+      "role": "當前職位",
+      "role_val": "Lead Solutions Engineer",
+      "location": "位置",
+      "location_val": "越南 / 遠端",
+      "status": "狀態",
+      "status_val": "開放合作"
+    }
+  },
+  "site": {
+    "logo": "HOANG DANG DAO",
+    "name": "Dang Dao",
+    "tagline": "全端開發者，打造數位體驗",
+    "title": "Dang Dao — 作品集"
+  },
+  "theme": {
+    "dark": "暗黑",
+    "label": "主題",
+    "light": "明亮",
+    "system": "系統"
+  },
+  "ui": {
+    "button": {
+      "ghost": "幽靈",
+      "primary": "主要",
+      "secondary": "次要"
+    },
+    "link": {
+      "button": "連結按鈕",
+      "muted": "連結（柔和）",
+      "primary": "連結（主要）"
+    },
+    "section": "ui components",
+    "scroll": "滾動"
+  },
+  "contact": {
+    "title": "聯絡我",
+    "subtitle": "有專案想法或只是想打個招呼？給我留言吧。",
+    "form": {
+      "name": "姓名",
+      "email": "信箱",
+      "subject": "主旨",
+      "message": "留言",
+      "sending": "傳送中",
+      "send": "傳送訊息",
+      "success": "訊息傳送成功！",
+      "error": "出了點問題。請重試。"
+    },
+    "info": {
+      "title": "聯絡方式",
+      "text": "請隨時透過以下任一管道與我聯絡。",
+      "email": "信箱",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
+  }
+}

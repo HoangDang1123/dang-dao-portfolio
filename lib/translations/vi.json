@@ -1,0 +1,161 @@
+{
+  "footer": {
+    "text": "Thiết kế & Phát triển bởi Hoàng Đăng Đào."
+  },
+  "nav": {
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "experience": "Kinh nghiệm",
+    "projects": "Dự án",
+    "skills": "Kỹ năng"
+  },
+  "section": {
+    "hero": {
+      "name": "Đào Hoàng Đăng",
+      "body": "Xây dựng ứng dụng web hiệu năng cao và hệ thống thông minh. Chuyên về thiết kế responsive, backend mạnh mẽ và giao diện người dùng tinh tế.",
+      "title": "Giới thiệu",
+      "greeting": "Xin chào, tôi là",
+      "subtitle": "Full-stack Developer",
+      "cv": "Tải CV",
+      "roles": "Kỹ sư Full Stack|Kiến trúc sư Giải pháp AI|Chuyên gia Giao diện Tương tác|Nhà phát triển Hệ thống Sáng tạo"
+    },
+    "contact": {
+      "body": "Có dự án trong đầu hay chỉ muốn nói xin chào? Hãy gửi tin nhắn cho tôi.",
+      "send": "Gửi tin nhắn",
+      "title": "Liên hệ"
+    },
+    "experience": {
+      "title": "Kinh nghiệm",
+      "present": "Hiện tại",
+      "view_more": "Xem thêm",
+      "data": {
+        "1": {
+          "company": "TechCorp Solutions",
+          "role": "Kỹ sư Giải pháp Chính",
+          "description": "Dẫn dắt kiến trúc và phát triển các ứng dụng web doanh nghiệp. Hướng dẫn lập trình viên cấp dưới, đưa ra quyết định kỹ thuật và cung cấp các giải pháp full-stack có khả năng mở rộng."
+        },
+        "2": {
+          "company": "Digital Dynamics",
+          "role": "Lập trình viên Full Stack",
+          "description": "Phát triển và duy trì nhiều ứng dụng web cho khách hàng. Triển khai RESTful API, tối ưu hóa truy vấn cơ sở dữ liệu và xây dựng các thành phần UI responsive."
+        },
+        "3": {
+          "company": "StartUp Labs",
+          "role": "Lập trình viên Frontend",
+          "description": "Xây dựng giao diện người dùng tương tác cho các sản phẩm SaaS. Phối hợp với nhà thiết kế để triển khai bố cục responsive và hoạt ảnh mượt mà."
+        },
+        "4": {
+          "company": "WebAgency Pro",
+          "role": "Lập trình viên Junior",
+          "description": "Đóng góp vào nhiều dự án web từ nền tảng thương mại điện tử đến trang web doanh nghiệp. Có nền tảng vững chắc về HTML, CSS, JavaScript và PHP."
+        }
+      }
+    },
+    "projects": {
+      "coming": "Sắp ra mắt...",
+      "title": "Dự án",
+      "view_project": "Xem dự án",
+      "source_code": "Mã nguồn",
+      "view_more": "Xem thêm dự án",
+      "data": {
+        "1": {
+          "title": "CloudSync Dashboard",
+          "description": "Bảng điều khiển giám sát đám mây thời gian thực với số liệu trực tiếp, quản lý cảnh báo và trực quan hóa dữ liệu tương tác cho nhóm DevOps."
+        },
+        "2": {
+          "title": "AI Content Studio",
+          "description": "Nền tảng tạo nội dung sử dụng AI với hỗ trợ đa mô hình, chỉnh sửa cộng tác và quy trình xuất bản tự động."
+        },
+        "3": {
+          "title": "E-Commerce Engine",
+          "description": "Backend thương mại điện tử headless với quản lý sản phẩm, xử lý thanh toán, theo dõi tồn kho và bảng phân tích cho người bán."
+        },
+        "4": {
+          "title": "DevFlow CLI",
+          "description": "Công cụ CLI tăng năng suất lập trình viên tự động hóa quy trình git, tạo dự án mới và triển khai với plugin tùy chỉnh."
+        },
+        "5": {
+          "title": "PixelForge",
+          "description": "Trình chỉnh sửa ảnh trên trình duyệt với hỗ trợ layer, cộng tác thời gian thực và bộ lọc tăng tốc GPU sử dụng WebGPU."
+        },
+        "6": {
+          "title": "PulseMetrics",
+          "description": "Nền tảng phân tích thời gian thực truyền số liệu sản phẩm qua WebSocket, với bảng điều khiển ClickHouse và cảnh báo tự động."
+        },
+        "7": {
+          "title": "Orbit Scheduler",
+          "description": "Dịch vụ lập lịch tác vụ phân tán viết bằng Go và gRPC, sử dụng Kafka cho hàng đợi tin cậy và Kubernetes để mở rộng."
+        },
+        "8": {
+          "title": "SentinelAuth",
+          "description": "Microservice xác thực an toàn triển khai luồng OAuth2 và JWT với lưu trữ phiên Redis và cơ sở dữ liệu PostgreSQL."
+        }
+      }
+    },
+    "skills": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "title": "Kỹ năng",
+      "tools": "Tools & DevOps"
+    },
+    "about": {
+      "title": "Giới thiệu",
+      "name": "Đào Hoàng Đăng",
+      "text1": "Tôi là Đào Hoàng Đăng, một kỹ sư phần mềm tận tâm xây dựng những trải nghiệm số liền mạch. Với nền tảng vững chắc về kiến trúc full-stack và thiết kế tương tác, tôi chuyên kết hợp logic mạnh mẽ với giao diện người dùng tinh tế.",
+      "text2": "Phương pháp của tôi kết hợp sự chính xác kỹ thuật với thẩm mỹ thiết kế hiện đại, đảm bảo mọi dòng code đều mang lại trải nghiệm nhanh, trực quan và dễ tiếp cận cho người dùng. Tôi luôn tìm kiếm những thách thức tại điểm giao thoa giữa công nghệ web và hệ thống thông minh.",
+      "role": "Vai trò hiện tại",
+      "role_val": "Lead Solutions Engineer",
+      "location": "Vị trí",
+      "location_val": "Việt Nam / Remote",
+      "status": "Trạng thái",
+      "status_val": "Sẵn sàng hợp tác"
+    }
+  },
+  "site": {
+    "logo": "ĐÀO HOÀNG ĐĂNG",
+    "name": "Dang Dao",
+    "tagline": "Lập trình viên full-stack tạo ra những trải nghiệm số",
+    "title": "Dang Dao — Portfolio"
+  },
+  "theme": {
+    "dark": "Tối",
+    "label": "Giao diện",
+    "light": "Sáng",
+    "system": "Hệ thống"
+  },
+  "ui": {
+    "button": {
+      "ghost": "Ẩn",
+      "primary": "Chính",
+      "secondary": "Phụ"
+    },
+    "link": {
+      "button": "Liên kết dạng nút",
+      "muted": "Liên kết mờ",
+      "primary": "Liên kết chính"
+    },
+    "section": "ui components",
+    "scroll": "Cuộn"
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "subtitle": "Có dự án trong đầu hay chỉ muốn nói xin chào? Hãy gửi tin nhắn cho tôi.",
+    "form": {
+      "name": "Họ tên",
+      "email": "Email",
+      "subject": "Chủ đề",
+      "message": "Nội dung",
+      "sending": "Đang gửi",
+      "send": "Gửi tin nhắn",
+      "success": "Tin nhắn đã được gửi thành công!",
+      "error": "Đã xảy ra lỗi. Vui lòng thử lại."
+    },
+    "info": {
+      "title": "Thông tin liên hệ",
+      "text": "Đừng ngần ngại liên hệ qua bất kỳ kênh nào dưới đây.",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
+  }
+}
