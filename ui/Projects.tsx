@@ -63,12 +63,12 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
   return (
     <div className="group relative h-full w-full transition-transform duration-300 ease-out hover:scale-[1.03]">
       <div className="relative flex h-full flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card-solid)] transition-[border-color,box-shadow] duration-200 ease-out hover:border-[var(--neon)] hover:shadow-[0_0_18px_var(--neon-glow)]">
-        <div className={`relative h-40 overflow-hidden bg-gradient-to-br xs:h-48 sm:h-56 md:h-64 lg:h-80 ${PROJECT_GRADIENTS[index % PROJECT_GRADIENTS.length]}`}>
+        <div className={`relative overflow-hidden bg-gradient-to-br ${PROJECT_GRADIENTS[index % PROJECT_GRADIENTS.length]}`}>
           {project.image && (
             <img
               src={project.image}
               alt={t(`section.projects.data.${project.id}.title`)}
-              className="absolute inset-0 h-full w-full object-contain"
+              className="block w-full h-auto object-contain"
               loading="lazy"
             />
           )}
