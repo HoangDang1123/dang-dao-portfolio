@@ -48,20 +48,16 @@
           "description": "Le frontend d'une plateforme e-commerce de vêtements avec recherche et filtres de produits, panier d'achat et paiement VNPay — construit avec Next.js et Tailwind CSS, adossé à des API MongoDB, au sein d'une équipe de trois personnes."
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "Une plateforme de génération de contenu alimentée par l'IA avec support multi-modèle, édition collaborative et flux de publication automatisés."
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "Un backend e-commerce headless avec gestion des produits, traitement des paiements, suivi des stocks et un panneau d'analyse des marchands."
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "Un outil CLI de productivité pour développeurs qui automatise les workflows git, le scaffolding de projets et les pipelines de déploiement avec des plugins personnalisables."
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "Un éditeur d'images basé sur le navigateur avec prise en charge des calques, collaboration en temps réel et filtres accélérés par GPU utilisant WebGPU."
         }
       }
     },

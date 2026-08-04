@@ -10,7 +10,13 @@ export interface ProjectEntry {
 export const projects: ProjectEntry[] = [
   {
     id: '1',
-    technologies: ['Next.js', 'TypeScript', 'MongoDB', 'Tailwind CSS', 'REST API'],
+    technologies: [
+      'Next.js',
+      'TypeScript',
+      'MongoDB',
+      'Tailwind CSS',
+      'REST API'
+    ],
     liveUrl: 'https://share-and-care-client.vercel.app/',
     repoUrl: 'https://github.com/HoangDang1123/share-and-care-ecommerce-client',
     image: '/image/projects/share-and-care-client.png',
@@ -19,13 +25,11 @@ export const projects: ProjectEntry[] = [
     id: '2',
     technologies: [
       'Next.js',
-      'React',
       'TypeScript',
       'Tailwind CSS',
       'Three.js',
       'React Three Fiber',
       'Framer Motion',
-      'Vercel',
     ],
     liveUrl: 'https://dang-dao-portfolio.vercel.app/',
     repoUrl: 'https://github.com/HoangDang1123/dang-dao-portfolio',
@@ -35,11 +39,9 @@ export const projects: ProjectEntry[] = [
     id: '3',
     technologies: [
       'Next.js',
-      'React',
       'TypeScript',
       'HTML5 Canvas API',
       'Tailwind CSS',
-      'Vercel',
     ],
     liveUrl: 'https://draw-camera-tool.vercel.app/',
     repoUrl: 'https://github.com/HoangDang1123/draw-camera-tool',
@@ -49,11 +51,9 @@ export const projects: ProjectEntry[] = [
     id: '4',
     technologies: [
       'Next.js',
-      'React',
       'TypeScript',
       'Tailwind CSS',
       'Firebase',
-      'Vercel',
     ],
     liveUrl: 'https://ntu-review-hub.vercel.app/',
     repoUrl: 'https://github.com/HoangDang1123/ntu-review-hub',

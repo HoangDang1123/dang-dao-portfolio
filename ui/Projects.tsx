@@ -68,7 +68,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
             <img
               src={project.image}
               alt={t(`section.projects.data.${project.id}.title`)}
-              className="absolute inset-0 h-full w-full object-cover"
+              className="absolute inset-0 h-full w-full object-contain"
               loading="lazy"
             />
           )}
@@ -90,7 +90,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
           </p>
 
           <div className="flex flex-wrap gap-1.5 mb-4">
-            {project.technologies.slice(3).map((tech) => (
+            {project.technologies.map((tech) => (
               <span
                 key={tech}
                 className="rounded-md border border-[var(--neon-border)] bg-[var(--neon)]/5 px-2 py-0.5 text-[10px] font-medium text-[var(--neon)] transition-all duration-300 group-hover:border-[var(--neon)] group-hover:bg-[var(--neon)]/10"

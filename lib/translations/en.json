@@ -53,32 +53,16 @@
           "description": "The frontend of an e-commerce clothing platform with product search and filtering, a shopping cart, and VNPay checkout — built with Next.js and Tailwind CSS, backed by MongoDB APIs, as part of a three-member team."
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "An AI-powered content generation platform with multi-model support, collaborative editing, and automated publishing workflows."
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "A headless e-commerce backend with product management, payment processing, inventory tracking, and a merchant analytics panel."
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "A developer productivity CLI tool that automates git workflows, project scaffolding, and deployment pipelines with customizable plugins."
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "A browser-based image editor with layer support, real-time collaboration, and GPU-accelerated filters using WebGPU."
-        },
-        "6": {
-          "title": "PulseMetrics",
-          "description": "A real-time analytics platform streaming live product metrics over WebSockets, with ClickHouse-powered dashboards and alerting."
-        },
-        "7": {
-          "title": "Orbit Scheduler",
-          "description": "A distributed job scheduling service built with Go and gRPC, backed by Kafka for reliable queueing and Kubernetes for scale."
-        },
-        "8": {
-          "title": "SentinelAuth",
-          "description": "A secure authentication microservice implementing OAuth2 and JWT flows with Redis session storage and PostgreSQL persistence."
         }
       }
     },

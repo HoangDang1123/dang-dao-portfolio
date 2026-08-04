@@ -48,20 +48,16 @@
           "description": "상품 검색·필터링, 장바구니, VNPay 결제를 지원하는 의류 이커머스 플랫폼의 프론트엔드입니다 — Next.js와 Tailwind CSS로 구축하고 MongoDB API를 연동했으며, 3인 팀으로 진행했습니다."
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "AI 기반 콘텐츠 생성 플랫폼으로, 멀티모델 지원, 협업 편집 및 자동화된 게시 워크플로우를 갖추고 있습니다."
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "헤드리스 전자상거래 백엔드로, 제품 관리, 결제 처리, 재고 추적 및 판매자 분석 패널을 포함합니다."
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "개발자 생산성 CLI 도구로, 사용자 정의 가능한 플러그인을 통해 git 워크플로우, 프로젝트 스캐폴딩 및 배포 파이프라인을 자동화합니다."
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "브라우저 기반 이미지 편집기로, 레이어 지원, 실시간 협업 및 WebGPU를 사용한 GPU 가속 필터를 제공합니다."
         }
       }
     },

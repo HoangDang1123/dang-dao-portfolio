@@ -53,32 +53,16 @@
           "description": "Giao diện frontend cho nền tảng thương mại điện tử thời trang với tìm kiếm và lọc sản phẩm, giỏ hàng và thanh toán VNPay — xây dựng bằng Next.js và Tailwind CSS, kết nối với các API MongoDB, trong đội ngũ ba thành viên."
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "Nền tảng tạo nội dung sử dụng AI với hỗ trợ đa mô hình, chỉnh sửa cộng tác và quy trình xuất bản tự động."
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "Backend thương mại điện tử headless với quản lý sản phẩm, xử lý thanh toán, theo dõi tồn kho và bảng phân tích cho người bán."
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "Công cụ CLI tăng năng suất lập trình viên tự động hóa quy trình git, tạo dự án mới và triển khai với plugin tùy chỉnh."
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "Trình chỉnh sửa ảnh trên trình duyệt với hỗ trợ layer, cộng tác thời gian thực và bộ lọc tăng tốc GPU sử dụng WebGPU."
-        },
-        "6": {
-          "title": "PulseMetrics",
-          "description": "Nền tảng phân tích thời gian thực truyền số liệu sản phẩm qua WebSocket, với bảng điều khiển ClickHouse và cảnh báo tự động."
-        },
-        "7": {
-          "title": "Orbit Scheduler",
-          "description": "Dịch vụ lập lịch tác vụ phân tán viết bằng Go và gRPC, sử dụng Kafka cho hàng đợi tin cậy và Kubernetes để mở rộng."
-        },
-        "8": {
-          "title": "SentinelAuth",
-          "description": "Microservice xác thực an toàn triển khai luồng OAuth2 và JWT với lưu trữ phiên Redis và cơ sở dữ liệu PostgreSQL."
         }
       }
     },

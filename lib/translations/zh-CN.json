@@ -48,20 +48,16 @@
           "description": "服装电商平台的前端，包含商品搜索与筛选、购物车以及 VNPay 结账 — 使用 Next.js 与 Tailwind CSS 构建，以 MongoDB API 为后端，由三人团队协作完成。"
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "一款AI驱动的内容生成平台，支持多模型、协作编辑和自动化发布工作流。"
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "无头电商后端，包含产品管理、支付处理、库存追踪和商户分析面板。"
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "一款开发者生产力CLI工具，通过可定制插件自动化git工作流、项目脚手架和部署流水线。"
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "基于浏览器的图像编辑器，支持图层、实时协作以及使用WebGPU的GPU加速滤镜。"
         }
       }
     },

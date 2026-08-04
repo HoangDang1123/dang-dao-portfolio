@@ -48,20 +48,16 @@
           "description": "商品検索・フィルタリング、ショッピングカート、VNPay決済を備えた衣料品ECプラットフォームのフロントエンド — Next.jsとTailwind CSSで構築し、MongoDB APIをバックエンドとし、3名のチームで開発。"
         },
         "2": {
-          "title": "AI Content Studio",
+          "title": "Dang Dao Portfolio",
           "description": "AIを活用したコンテンツ生成プラットフォーム。マルチモデルサポート、共同編集、自動公開ワークフローを備える。"
         },
         "3": {
-          "title": "E-Commerce Engine",
+          "title": "Draw CCTV Configuration Tool",
           "description": "ヘッドレスECバックエンド。商品管理、決済処理、在庫追跡、マーチャント分析パネルを搭載。"
         },
         "4": {
-          "title": "DevFlow CLI",
+          "title": "NTU Review Hub",
           "description": "開発者向け生産性向上CLIツール。カスタマイズ可能なプラグインでgitワークフロー、プロジェクトスキャフォールディング、デプロイパイプラインを自動化。"
-        },
-        "5": {
-          "title": "PixelForge",
-          "description": "ブラウザベースの画像エディタ。レイヤー対応、リアルタイム共同編集、WebGPUを使用したGPU加速フィルターを搭載。"
         }
       }
     },
