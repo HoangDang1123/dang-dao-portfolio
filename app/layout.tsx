@@ -5,6 +5,7 @@ import { Providers } from "@/components/common/Providers";
 import { Header } from "@/components/layout/Header";
 import { Cursor } from "@/components/common/Cursor";
 import { Footer } from "@/components/layout/Footer";
+import { ScrollToTop } from "@/components/common/ScrollToTop";
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
@@ -25,6 +26,7 @@ export default function RootLayout({
       <body className="cursor-none">
         <Providers>
           <Cursor />
+          <ScrollToTop />
           <div className="scroll-container">
             <Header />
             <main className="pt-header">{children}</main>

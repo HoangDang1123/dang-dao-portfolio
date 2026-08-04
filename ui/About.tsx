@@ -39,29 +39,28 @@ export default function About() {
   return (
     <Section id="about" title={t('section.about.title')}>
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[30%_1fr] lg:gap-16">
-        <div className="relative h-[300px] w-full overflow-hidden rounded-xl lg:aspect-square lg:h-auto">
+        <div className="relative w-full overflow-hidden rounded-xl">
           <img
             src="/image/about-me.jpg"
             alt="Dang Dao"
             className="h-full w-full rounded-xl object-cover"
           />
-          <div className="pointer-events-none absolute inset-0 z-10 rounded-xl bg-[radial-gradient(circle_at_50%_50%,var(--neon)_0%,transparent_70%)] opacity-[0.08]" />
         </div>
-        <div className="flex flex-col justify-between px-block">
+        <div className="flex flex-col justify-between px-0 sm:px-2 lg:px-block">
           <div className='space-y-5'>
-            <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            <h3 className="text-2xl font-bold tracking-tight xs:text-3xl sm:text-4xl">
               <span className="bg-gradient-to-r from-[var(--fg)] to-[var(--neon)] bg-clip-text text-transparent">
                 {t('section.about.name')}
               </span>
             </h3>
-            <p className="text-sm leading-relaxed text-[var(--muted)] sm:text-base">
+            <p className="text-sm leading-relaxed text-[var(--muted)] sm:text-base text-justify">
               {t('section.about.text1')}
             </p>
-            <p className="text-sm leading-relaxed text-[var(--muted)] sm:text-base">
+            <p className="text-sm leading-relaxed text-[var(--muted)] sm:text-base text-justify">
               {t('section.about.text2')}
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-3 pt-10 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 pt-8 xs:grid-cols-2 sm:pt-10 md:grid-cols-3">
             <BadgeCard
               icon={<Briefcase size={16} />}
               label={t('section.about.role')}

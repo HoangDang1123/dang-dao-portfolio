@@ -43,8 +43,8 @@ export default function Contact() {
               <ContactInfoCard
                 icon={<LinkedInIcon className="h-5 w-5" />}
                 label={t('contact.info.linkedin')}
-                value="linkedin.com/in/hoang-dang-dao"
-                href="https://www.linkedin.com/in/hoang-dang-dao-108b22286/"
+                value="linkedin.com/in/dang-dao"
+                href="https://www.linkedin.com/in/dang-dao"
                 target="_blank"
                 rel="noopener noreferrer"
               />

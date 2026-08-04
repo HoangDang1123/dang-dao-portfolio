@@ -2,15 +2,22 @@
 
 import Image from 'next/image'
 import NextLink from 'next/link'
+import { useState, useRef } from 'react'
+import { Menu, X } from 'lucide-react'
 import { ThemeSelector } from '../common/ThemeSelector'
 import { LanguageSelector } from '../common/LanguageSelector'
 import { Link } from '../ui/Link'
 import { useLanguage } from '@/hooks/useLanguage'
+import { useClickOutside } from '@/hooks/useClickOutside'
 
 const NAV_ITEMS = ['about', 'experience', 'projects', 'skills', 'contact'] as const
 
 export function Header() {
     const { t } = useLanguage()
+    const [menuOpen, setMenuOpen] = useState(false)
+    const menuRef = useRef<HTMLDivElement>(null)
+
+    useClickOutside(menuRef, () => setMenuOpen(false))
 
     const scrollToTop = (e: React.MouseEvent) => {
         e.preventDefault()
@@ -22,7 +29,7 @@ export function Header() {
 
     return (
         <header className="fixed inset-x-0 top-0 z-50 bg-[var(--bg)]/70 backdrop-blur-md transition-colors duration-300">
-            <div className="mx-auto flex h-header max-w-full items-center justify-between px-page">
+            <div className="mx-auto flex h-header w-full max-w-[120rem] items-center justify-between px-gutter xs:px-gutter-xs sm:px-gutter-sm md:px-gutter-md lg:px-gutter-lg xl:px-gutter-xl">
                 <NextLink
                     href="/"
                     onClick={scrollToTop}
@@ -61,6 +68,38 @@ export function Header() {
                 <div className="flex items-center gap-tight">
                     <ThemeSelector />
                     <LanguageSelector />
+                    <div ref={menuRef} className="relative md:hidden">
+                        <button
+                            type="button"
+                            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+                            aria-expanded={menuOpen}
+                            aria-controls="mobile-nav"
+                            onClick={() => setMenuOpen((v) => !v)}
+                            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--neon-border)] bg-[var(--accent-dim)] text-[var(--neon)] backdrop-blur-sm transition-all duration-300 hover:border-[var(--accent)] hover:shadow-[0_0_20px_4px_var(--neon-glow)]"
+                        >
+                            {menuOpen ? <X size={18} /> : <Menu size={18} />}
+                        </button>
+
+                        {menuOpen && (
+                            <nav
+                                id="mobile-nav"
+                                className="absolute right-0 top-11 z-50 w-52 overflow-hidden rounded-md border border-[var(--neon-border)] bg-[var(--card)] py-tight shadow-lg shadow-[var(--neon-glow)]/10 backdrop-blur-md"
+                            >
+                                {NAV_ITEMS.map((item) => (
+                                    <Link
+                                        key={item}
+                                        href={`#${item}`}
+                                        variant="nav"
+                                        size="md"
+                                        className="block w-full px-inset py-2.5 transition-all duration-200 hover:bg-[var(--accent-dim)] hover:text-[var(--neon)]"
+                                        onClick={() => setMenuOpen(false)}
+                                    >
+                                        {t(`nav.${item}`)}
+                                    </Link>
+                                ))}
+                            </nav>
+                        )}
+                    </div>
                 </div>
             </div>
         </header>

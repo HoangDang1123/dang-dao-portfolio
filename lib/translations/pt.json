@@ -28,24 +28,14 @@
       "title": "Experience",
       "data": {
         "1": {
-          "company": "TechCorp Solutions",
-          "role": "Engenheiro Líder de Soluções",
-          "description": "Liderando a arquitetura e o desenvolvimento de aplicações web empresariais. Mentorando desenvolvedores júnior, conduzindo decisões técnicas e entregando soluções full-stack escaláveis."
+          "company": "Yedda.AI",
+          "role": "Engenheiro de Software",
+          "description": "Construí o módulo empresarial de precificação — um sistema de cotações full-stack com um mecanismo de precificação próprio sobre mais de 30 tabelas relacionais interconectadas (React, Node.js, SQL Server). Desenvolvi módulos CMS do sistema de gestão de tarefas (Worker, Checker, Timeline, Template) em React e uma ferramenta interna em Angular para configurar a contagem de IA com anotação de regiões e vetores de CCTV."
         },
         "2": {
-          "company": "Digital Dynamics",
-          "role": "Desenvolvedor Full Stack",
-          "description": "Desenvolvi e mantive múltiplas aplicações web voltadas para o cliente. Implementei APIs RESTful, otimizei consultas de banco de dados e construí componentes de UI responsivos."
-        },
-        "3": {
-          "company": "StartUp Labs",
-          "role": "Desenvolvedor Frontend",
-          "description": "Construí interfaces de usuário interativas para produtos SaaS. Colaborei com designers para implementar layouts responsivos perfeitos em pixel e animações suaves."
-        },
-        "4": {
-          "company": "WebAgency Pro",
-          "role": "Desenvolvedor Júnior",
-          "description": "Contribuí para vários projetos web, desde plataformas de e-commerce até sites corporativos. Adquiri fundamentos sólidos em HTML, CSS, JavaScript e PHP."
+          "company": "IT Department, Nha Trang University",
+          "role": "Desenvolvedor Front-end",
+          "description": "Desenvolvi o frontend de uma plataforma universitária de gestão de pesquisas, criando interfaces de pesquisa personalizáveis, integrando APIs REST e melhorando o fluxo de coleta de feedback."
         }
       }
     },
@@ -54,8 +44,8 @@
       "title": "Projects",
       "data": {
         "1": {
-          "title": "CloudSync Dashboard",
-          "description": "Um painel de monitoramento em nuvem em tempo real com métricas ao vivo, gerenciamento de alertas e visualizações de dados interativas para equipes DevOps."
+          "title": "Clothing E-commerce Website",
+          "description": "O frontend de uma plataforma de e-commerce de roupas com busca e filtros de produtos, carrinho de compras e checkout via VNPay — construído com Next.js e Tailwind CSS, apoiado por APIs MongoDB, como parte de um time de três pessoas."
         },
         "2": {
           "title": "AI Content Studio",
@@ -79,15 +69,16 @@
       "backend": "Backend",
       "frontend": "Frontend",
       "title": "Skills",
-      "tools": "Tools & DevOps"
+      "tools": "Ferramentas",
+      "ai_tools": "Ferramentas de IA"
     },
     "about": {
       "title": "Sobre mim",
       "name": "Hoang Dang Dao",
-      "text1": "Sou Hoang Dang Dao, um engenheiro de software dedicado a construir experiências digitais perfeitas. Com uma base sólida em arquitetura full-stack e design interativo, especializo-me em combinar lógica robusta com interfaces de usuário refinadas.",
-      "text2": "Minha abordagem combina precisão técnica com estética de design moderno, garantindo que cada linha de código se traduza em uma experiência rápida, intuitiva e acessível para o usuário. Estou sempre em busca de desafios na interseção entre tecnologia web e sistemas inteligentes.",
+      "text1": "Sou Hoang Dang Dao, engenheiro de software com mais de um ano de experiência construindo aplicações web, ferramentas internas e sistemas de software empresariais. Projeto fluxos escaláveis, desenvolvo funcionalidades full-stack e integro serviços de backend — transformando requisitos de negócio complexos em software confiável e de fácil manutenção.",
+      "text2": "Sou comprometido com o aprendizado contínuo e com a criação de sistemas confiáveis e eficientes. Meu trabalho vai de backends empresariais a interfaces refinadas, sempre equilibrando qualidade técnica com a experiência de quem usa.",
       "role": "Função atual",
-      "role_val": "Lead Solutions Engineer",
+      "role_val": "Software Engineer",
       "location": "Localização",
       "location_val": "Vietnã / Remoto",
       "status": "Status",

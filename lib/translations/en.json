@@ -30,24 +30,14 @@
       "view_more": "View More",
       "data": {
         "1": {
-          "company": "TechCorp Solutions",
-          "role": "Lead Solutions Engineer",
-          "description": "Leading the architecture and development of enterprise web applications. Mentoring junior developers, driving technical decisions, and delivering scalable full-stack solutions."
+          "company": "Yedda.AI",
+          "role": "Software Engineer",
+          "description": "Built the enterprise Pricing Module — a full-stack quotation system with a custom pricing engine over 30+ interconnected relational tables (React, Node.js, SQL Server). Developed Task Management CMS modules (Worker, Checker, Timeline, Template) in React, and an internal Angular tool for AI counting configuration with CCTV region and vector annotation."
         },
         "2": {
-          "company": "Digital Dynamics",
-          "role": "Full Stack Developer",
-          "description": "Developed and maintained multiple client-facing web applications. Implemented RESTful APIs, optimized database queries, and built responsive UI components."
-        },
-        "3": {
-          "company": "StartUp Labs",
-          "role": "Frontend Developer",
-          "description": "Built interactive user interfaces for SaaS products. Collaborated with designers to implement pixel-perfect responsive layouts and smooth animations."
-        },
-        "4": {
-          "company": "WebAgency Pro",
-          "role": "Junior Developer",
-          "description": "Contributed to various web projects ranging from e-commerce platforms to corporate websites. Gained strong fundamentals in HTML, CSS, JavaScript, and PHP."
+          "company": "IT Department, Nha Trang University",
+          "role": "Front-end Developer",
+          "description": "Developed the frontend for a university survey management platform, building customizable survey interfaces, integrating REST APIs, and improving the feedback collection workflow."
         }
       }
     },
@@ -59,8 +49,8 @@
       "view_more": "View More Projects",
       "data": {
         "1": {
-          "title": "CloudSync Dashboard",
-          "description": "A real-time cloud monitoring dashboard with live metrics, alert management, and interactive data visualizations for DevOps teams."
+          "title": "Clothing E-commerce Website",
+          "description": "The frontend of an e-commerce clothing platform with product search and filtering, a shopping cart, and VNPay checkout — built with Next.js and Tailwind CSS, backed by MongoDB APIs, as part of a three-member team."
         },
         "2": {
           "title": "AI Content Studio",
@@ -95,10 +85,10 @@
     "about": {
       "title": "About Me",
       "name": "Hoang Dang Dao",
-      "text1": "I am Hoang Dang Dao, a software engineer dedicated to building seamless digital experiences. With a strong foundation in full-stack architecture and interactive design, I specialize in combining robust logic with polished user interfaces.",
-      "text2": "My approach blends technical precision with modern design aesthetics, ensuring that every line of code translates into a fast, intuitive, and accessible experience for the user. I'm always looking for challenges at the intersection of web technology and intelligent systems.",
+      "text1": "I'm Hoang Dang Dao, a software engineer with over a year of experience building web applications, internal tools, and enterprise software systems. I design scalable workflows, develop full-stack features, and integrate backend services — turning complex business requirements into maintainable, reliable software.",
+      "text2": "I'm committed to continuous learning and building reliable, efficient systems. My work spans from enterprise backends to polished interfaces, always balancing technical quality with the experience of the people using it.",
       "role": "Current Role",
-      "role_val": "Lead Solutions Engineer",
+      "role_val": "Software Engineer",
       "location": "Location",
       "location_val": "Vietnam / Remote",
       "status": "Status",
@@ -108,7 +98,12 @@
       "backend": "Backend",
       "frontend": "Frontend",
       "title": "Skills",
-      "tools": "Tools & DevOps"
+      "tools": "Tools",
+      "languages": "Languages",
+      "frameworks": "Frameworks & UI",
+      "databases": "Databases",
+      "ai_tools": "AI Tools",
+      "subtitle": "The technologies, tools, and practices I use to build and ship products."
     }
   },
   "site": {

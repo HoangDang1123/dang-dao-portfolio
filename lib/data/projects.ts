@@ -3,54 +3,60 @@ export interface ProjectEntry {
   technologies: string[]
   liveUrl?: string
   repoUrl?: string
+  /** Project preview image — drop the matching file into public/image/projects/, e.g. /image/projects/1.png */
   image?: string
 }
 
 export const projects: ProjectEntry[] = [
   {
     id: '1',
-    technologies: ['Next.js', 'TypeScript', 'D3.js', 'WebSocket', 'Tailwind CSS'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
+    technologies: ['Next.js', 'TypeScript', 'MongoDB', 'Tailwind CSS', 'REST API'],
+    liveUrl: 'https://share-and-care-client.vercel.app/',
+    repoUrl: 'https://github.com/HoangDang1123/share-and-care-ecommerce-client',
+    image: '/image/projects/share-and-care-client.png',
   },
   {
     id: '2',
-    technologies: ['React', 'Node.js', 'OpenAI API', 'PostgreSQL', 'Redis'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
+    technologies: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Three.js',
+      'React Three Fiber',
+      'Framer Motion',
+      'Vercel',
+    ],
+    liveUrl: 'https://dang-dao-portfolio.vercel.app/',
+    repoUrl: 'https://github.com/HoangDang1123/dang-dao-portfolio',
+    image: '/image/projects/dang-dao-portfolio.png',
   },
   {
     id: '3',
-    technologies: ['Node.js', 'Express', 'MongoDB', 'Stripe API', 'Docker'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
+    technologies: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'HTML5 Canvas API',
+      'Tailwind CSS',
+      'Vercel',
+    ],
+    liveUrl: 'https://draw-camera-tool.vercel.app/',
+    repoUrl: 'https://github.com/HoangDang1123/draw-camera-tool',
+    image: '/image/projects/draw-camera-tool.png',
   },
   {
     id: '4',
-    technologies: ['Go', 'Cobra', 'GitHub API', 'YAML', 'Shell'],
-    repoUrl: 'https://github.com/example',
-  },
-  {
-    id: '5',
-    technologies: ['TypeScript', 'WebGPU', 'Canvas API', 'WebSocket', 'Rust'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
-  },
-  {
-    id: '6',
-    technologies: ['React', 'TypeScript', 'WebSocket', 'ClickHouse', 'Docker'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
-  },
-  {
-    id: '7',
-    technologies: ['Go', 'gRPC', 'Kafka', 'PostgreSQL', 'Kubernetes'],
-    repoUrl: 'https://github.com/example',
-  },
-  {
-    id: '8',
-    technologies: ['Node.js', 'OAuth2', 'JWT', 'Redis', 'TypeScript'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/example',
+    technologies: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Firebase',
+      'Vercel',
+    ],
+    liveUrl: 'https://ntu-review-hub.vercel.app/',
+    repoUrl: 'https://github.com/HoangDang1123/ntu-review-hub',
+    image: '/image/projects/ntu-review-hub.png',
   },
 ]

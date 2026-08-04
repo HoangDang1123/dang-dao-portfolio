@@ -28,24 +28,14 @@
       "title": "Experience",
       "data": {
         "1": {
-          "company": "TechCorp Solutions",
-          "role": "首席解決方案工程師",
-          "description": "領導企業級Web應用的架構與開發。指導初級開發者，推動技術決策，交付可擴展的全棧解決方案。"
+          "company": "Yedda.AI",
+          "role": "軟體工程師",
+          "description": "開發企業級 Pricing Module — 一個自訂定價引擎、架構於 30 多張關聯資料表之上的全棧報價系統（React、Node.js、SQL Server）。使用 React 開發任務管理系統的 CMS 模組（Worker、Checker、Timeline、Template），並打造內部 Angular 工具，用於 CCTV 區域與向量標註的 AI 計數配置。"
         },
         "2": {
-          "company": "Digital Dynamics",
-          "role": "全棧開發工程師",
-          "description": "開發和維護多個面向客戶的Web應用。實現RESTful API，優化資料庫查詢，構建響應式UI元件。"
-        },
-        "3": {
-          "company": "StartUp Labs",
+          "company": "IT Department, Nha Trang University",
           "role": "前端開發工程師",
-          "description": "為SaaS產品構建互動式使用者介面。與設計師合作實現像素級完美的響應式佈局和流暢動畫。"
-        },
-        "4": {
-          "company": "WebAgency Pro",
-          "role": "初級開發工程師",
-          "description": "參與從電商平臺到企業網站的各類Web專案。在HTML、CSS、JavaScript和PHP方面打下堅實基礎。"
+          "description": "為大學調查管理平台開發前端，建立可自訂的調查介面、整合 REST API，並改善回饋收集流程。"
         }
       }
     },
@@ -54,8 +44,8 @@
       "title": "Projects",
       "data": {
         "1": {
-          "title": "CloudSync Dashboard",
-          "description": "面向DevOps團隊的即時雲監控儀表板，提供即時指標、警報管理和互動式資料視覺化。"
+          "title": "Clothing E-commerce Website",
+          "description": "服飾電商平台的前端，包含商品搜尋與篩選、購物車及 VNPay 結帳 — 使用 Next.js 與 Tailwind CSS 建構，以 MongoDB API 為後端，由三人團隊協作完成。"
         },
         "2": {
           "title": "AI Content Studio",
@@ -79,14 +69,15 @@
       "backend": "Backend",
       "frontend": "Frontend",
       "title": "Skills",
-      "tools": "Tools & DevOps"
+      "tools": "工具",
+      "ai_tools": "AI 工具"
     },
     "about": {
       "title": "關於我",
-      "text1": "我是 Hoang Dang Dao，一名致力於構建無縫數位體驗的軟體工程師。憑藉紮實的全棧架構和互動設計基礎，我專注於將強大的邏輯與精美的使用者介面相結合。",
-      "text2": "我的方法將技術的精確性與現代設計美學相融合，確保每一行程式碼都能為使用者帶來快速、直觀且易於存取的體驗。我始終在尋找網路技術與智慧系統交叉領域的挑戰。",
+      "text1": "我是 Hoang Dang Dao，一名擁有超過一年經驗的軟體工程師，專注於建構 Web 應用、內部工具與企業級軟體系統。我設計可擴展的工作流程、開發全棧功能並整合後端服務 — 將複雜的業務需求轉化為可維護、可靠的軟體。",
+      "text2": "我致力於持續學習，並打造可靠、高效的系統。我的工作涵蓋企業後端與精緻的使用者介面，始終在技術品質與使用者體驗之間取得平衡。",
       "role": "當前職位",
-      "role_val": "Lead Solutions Engineer",
+      "role_val": "Software Engineer",
       "location": "位置",
       "location_val": "越南 / 遠端",
       "status": "狀態",

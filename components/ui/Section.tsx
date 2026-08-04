@@ -22,7 +22,7 @@ export function Section({ id, title, children, className = '', fullScreen = fals
     >
       {title && !fullScreen && (
         <div className="mb-8 flex items-center gap-3 self-start">
-          <h2 className="text-3xl font-bold uppercase tracking-[0.25em] text-[var(--fg)]">
+          <h2 className="text-2xl font-bold uppercase tracking-[0.25em] text-[var(--fg)] xs:text-3xl">
             {title}
           </h2>
           <span className="h-px flex-1 bg-[var(--neon-border)]" />

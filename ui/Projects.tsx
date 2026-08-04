@@ -16,12 +16,12 @@ const PROJECT_GRADIENTS = [
   'from-amber-500/20 via-orange-500/20 to-red-500/20',
 ] as const
 
-function getSlotStyle(distance: number) {
+function getSlotStyle(distance: number, slotScale: number) {
   const absD = Math.abs(distance)
 
   if (absD > 2) {
     return {
-      x: distance * 260,
+      x: distance * 260 * slotScale,
       scale: 0.72,
       rotateY: distance > 0 ? -18 : 18,
       opacity: 0,
@@ -33,8 +33,8 @@ function getSlotStyle(distance: number) {
     absD === 0
       ? 0
       : absD === 1
-        ? distance * 360
-        : distance * 260
+        ? distance * 360 * slotScale
+        : distance * 260 * slotScale
 
   const scale =
     absD === 0
@@ -63,7 +63,15 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
   return (
     <div className="group relative h-full w-full transition-transform duration-300 ease-out hover:scale-[1.03]">
       <div className="relative flex h-full flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card-solid)] transition-[border-color,box-shadow] duration-200 ease-out hover:border-[var(--neon)] hover:shadow-[0_0_18px_var(--neon-glow)]">
-        <div className={`relative h-80 overflow-hidden bg-gradient-to-br ${PROJECT_GRADIENTS[index % PROJECT_GRADIENTS.length]}`}>
+        <div className={`relative h-40 overflow-hidden bg-gradient-to-br xs:h-48 sm:h-56 md:h-64 lg:h-80 ${PROJECT_GRADIENTS[index % PROJECT_GRADIENTS.length]}`}>
+          {project.image && (
+            <img
+              src={project.image}
+              alt={t(`section.projects.data.${project.id}.title`)}
+              className="absolute inset-0 h-full w-full object-cover"
+              loading="lazy"
+            />
+          )}
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,var(--neon)_0%,transparent_70%)] opacity-10" />
           <div
             className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
@@ -73,7 +81,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
           />
         </div>
 
-        <div className="flex flex-1 flex-col p-5">
+        <div className="flex flex-1 flex-col p-4 sm:p-5">
           <h3 className="mb-2 text-sm font-bold text-[var(--fg)] transition-colors duration-300 group-hover:text-[var(--neon)]">
             {t(`section.projects.data.${project.id}.title`)}
           </h3>
@@ -136,6 +144,17 @@ export default function Projects() {
   const suppressClickRef = useRef(false)
   const wheelDistanceRef = useRef(0)
   const [activeIndex, setActiveIndex] = useState(Math.floor(projects.length / 2))
+  const [slotScale, setSlotScale] = useState(1)
+
+  useEffect(() => {
+    const update = () => {
+      const w = window.innerWidth
+      setSlotScale(w < 640 ? 0.55 : w < 1024 ? 0.8 : 1)
+    }
+    update()
+    window.addEventListener('resize', update)
+    return () => window.removeEventListener('resize', update)
+  }, [])
 
   const moveTo = useCallback((nextIndex: number) => {
     setActiveIndex((nextIndex + projects.length) % projects.length)
@@ -188,60 +207,8 @@ export default function Projects() {
 
   return (
     <Section id="projects" title={t('section.projects.title')}>
-      <div className="relative px-page">
-        <div
-          ref={viewportRef}
-          onPointerDown={handlePointerDown}
-          onPointerUp={handlePointerUp}
-          onPointerCancel={() => {
-            dragStartRef.current = null
-            suppressClickRef.current = false
-          }}
-          className="relative h-[min(600px,80vh)] touch-pan-y select-none overflow-hidden [perspective:1400px]"
-          aria-label="Project carousel"
-        >
-          {projects.map((project, i) => {
-            const raw = i - activeIndex
-            const distance =
-              ((((raw + projects.length / 2) % projects.length) + projects.length) % projects.length) -
-              projects.length / 2
-            const style = getSlotStyle(distance)
-
-            return (
-              <div
-                key={project.id}
-                onClick={(event) => handleCardClick(event, i)}
-                className="absolute left-1/2 top-1/2 w-[min(380px,66vw)] h-[min(560px,70vh)] transition-[transform,opacity] duration-500 ease-out [transform-style:preserve-3d]"
-                style={{
-                  transform: `translate(-50%, -50%) translateX(${style.x}px) scale(${style.scale}) rotateY(${style.rotateY}deg)`,
-                  opacity: style.opacity,
-                  zIndex: style.zIndex,
-                  pointerEvents: style.opacity === 0 ? 'none' : 'auto',
-                  willChange: 'transform, opacity',
-                }}
-              >
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-1/2 top-[calc(100%+40px)] h-6 w-[90%] -translate-x-1/2 rounded-[50%] bg-[var(--neon-glow)] blur-xl"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-1/2 top-[calc(100%+16px)] h-56 w-[110%]"
-                  style={{
-                    transform: 'translateX(-50%) rotateX(90deg)',
-                    transformOrigin: 'top',
-                    background:
-                      'linear-gradient(to bottom, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.25) 45%, rgba(255,255,255,0) 85%)',
-                    filter: 'blur(24px)',
-                  }}
-                />
-                <ProjectCard project={project} index={i} />
-              </div>
-            )
-          })}
-        </div>
-
-        <div className="mt-10 flex justify-center gap-2" aria-label="Current project">
+      <div className="relative w-full">
+        {/* <div className="flex justify-center gap-2" aria-label="Current project">
           {projects.map((project, index) => (
             <button
               key={project.id}
@@ -252,10 +219,68 @@ export default function Projects() {
               className={`h-1 rounded-full transition-all duration-300 ${index === activeIndex ? 'w-4 bg-[var(--neon)] shadow-[0_0_10px_var(--neon-glow)]' : 'w-1 bg-[var(--muted)]/35 hover:bg-[var(--neon)]/70'}`}
             />
           ))}
+        </div> */}
+
+        <div
+          ref={viewportRef}
+          onPointerDown={handlePointerDown}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={() => {
+            dragStartRef.current = null
+            suppressClickRef.current = false
+          }}
+          className="relative h-[min(660px,88vh)] touch-pan-y select-none overflow-hidden [perspective:1400px]"
+          aria-label="Project carousel"
+        >
+          {projects.map((project, i) => {
+            const raw = i - activeIndex
+            const distance =
+              ((((raw + projects.length / 2) % projects.length) + projects.length) % projects.length) -
+              projects.length / 2
+            const style = getSlotStyle(distance, slotScale)
+
+            return (
+              <div
+                key={project.id}
+                onClick={(event) => handleCardClick(event, i)}
+                className="absolute left-1/2 top-[40%] w-[min(380px,72vw)] xs:w-[min(380px,66vw)] h-[min(500px,64vh)] transition-[transform,opacity] duration-500 ease-out [transform-style:preserve-3d]"
+                style={{
+                  transform: `translate(-50%, -50%) translateX(${style.x}px) scale(${style.scale}) rotateY(${style.rotateY}deg)`,
+                  opacity: style.opacity,
+                  zIndex: style.zIndex,
+                  pointerEvents: style.opacity === 0 ? 'none' : 'auto',
+                  willChange: 'transform, opacity',
+                }}
+              >
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-1/2 top-[calc(100%-12px)] h-10 w-[85%] -translate-x-1/2 rounded-[50%] bg-[var(--neon-glow)] opacity-50 blur-2xl"
+                />
+                <div
+                  aria-hidden="true"
+                  inert
+                  className="pointer-events-none absolute inset-0 select-none mt-6"
+                  style={{
+                    transform: 'scaleY(-1)',
+                    transformOrigin: '50% 100%',
+                    opacity: 0.45,
+                    filter: 'blur(1px)',
+                    WebkitMaskImage:
+                      'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 15%, rgba(0,0,0,0) 40%)',
+                    maskImage:
+                      'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 15%, rgba(0,0,0,0) 40%)',
+                  }}
+                >
+                  <ProjectCard project={project} index={i} />
+                </div>
+                <ProjectCard project={project} index={i} />
+              </div>
+            )
+          })}
         </div>
 
         <Reveal>
-          <ScrollIndicator href="contact" />
+          <ScrollIndicator href="skills" />
         </Reveal>
       </div>
     </Section>

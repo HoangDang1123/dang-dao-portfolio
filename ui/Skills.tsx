@@ -1,67 +1,65 @@
 'use client'
 
 import { Section } from '@/components/ui/Section'
-import { ContactForm, ContactInfoCard } from '@/components/form'
-import { EmailIcon, LinkedInIcon, GitHubIcon } from '@/components/icons'
+import { Reveal } from '@/components/common/Reveal'
 import { useLanguage } from '@/hooks/useLanguage'
+import { skillCategories } from '@/lib/data/skills'
 
 export default function Skills() {
   const { t } = useLanguage()
 
   return (
-    <Section id="contact" title={t('section.contact.title')}>
-      <div className="mx-auto">
-        <div className="mb-4 flex items-center gap-4">
-          <h2 className="font-display font-bold tracking-tight text-[var(--fg)] sm:text-xl">
-            {t('contact.title')}
-          </h2>
-          <div className="h-px flex-1 bg-gradient-to-r from-[var(--neon)]/30 to-transparent" />
-        </div>
-
-        <p className="mb-16 font-sans text-sm text-[var(--muted)] sm:text-sm">
-          {t('contact.subtitle')}
+    <Section id="skills" title={t('section.skills.title')}>
+      <div className="mx-auto w-full max-w-[min(1600px,95vw)] flex-1">
+        <p className="mb-10 font-sans text-sm text-[var(--muted)]">
+          {t('section.skills.subtitle')}
         </p>
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 px-60">
-          <div className="flex flex-col gap-8 lg:col-span-5">
-            <div>
-              <h3 className="mb-3 font-display text-lg font-bold text-[var(--fg)]">
-                {t('contact.info.title')}
-              </h3>
-              <p className="max-w-[30rem] font-sans text-sm leading-relaxed text-[var(--muted)]">
-                {t('contact.info.text')}
-              </p>
-            </div>
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+          {skillCategories.map((category, i) => (
+            <Reveal key={category.id} delay={i * 100}>
+              <div className="group h-full rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 transition-all duration-500 hover:border-[var(--neon)] hover:shadow-[0_0_30px_var(--neon-glow)] sm:p-6">
+                <h3 className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[var(--neon)]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--neon)]" />
+                  {t(category.labelKey)}
+                </h3>
 
-            <div className="flex flex-col gap-6">
-              <ContactInfoCard
-                icon={<EmailIcon className="h-5 w-5" />}
-                label={t('contact.info.email')}
-                value="daohoangdang1123@gmail.com"
-                href="mailto:daohoangdang1123@gmail.com"
-              />
-              <ContactInfoCard
-                icon={<LinkedInIcon className="h-5 w-5" />}
-                label={t('contact.info.linkedin')}
-                value="linkedin.com/in/hoang-dang-dao"
-                href="https://www.linkedin.com/in/hoang-dang-dao-108b22286/"
-                target="_blank"
-                rel="noopener noreferrer"
-              />
-              <ContactInfoCard
-                icon={<GitHubIcon className="h-5 w-5" />}
-                label={t('contact.info.github')}
-                value="https://github.com/HoangDang1123"
-                href="https://github.com/HoangDang1123"
-                target="_blank"
-                rel="noopener noreferrer"
-              />
-            </div>
-          </div>
-
-          <div className="flex flex-col lg:col-span-7">
-            <ContactForm />
-          </div>
+                <ul className="space-y-4">
+                  {category.skills.map((skill) => (
+                    <li
+                      key={skill.id}
+                      title={skill.description}
+                      className="cursor-default"
+                    >
+                      <div className="flex items-center gap-3">
+                        <img
+                          src={skill.image}
+                          alt={skill.name}
+                          className="h-8 w-8 shrink-0 rounded-md bg-[var(--bg)] object-contain p-1"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-baseline justify-between gap-2">
+                            <span className="truncate text-sm font-medium text-[var(--fg)]">
+                              {skill.name}
+                            </span>
+                            <span className="font-mono text-xs text-[var(--muted)]">
+                              {skill.level}%
+                            </span>
+                          </div>
+                          <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg)]">
+                            <div
+                              className="h-full rounded-full bg-[var(--neon)] transition-[width] duration-700 ease-out group-hover:bg-[var(--neon)]"
+                              style={{ width: `${skill.level}%` }}
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </Section>

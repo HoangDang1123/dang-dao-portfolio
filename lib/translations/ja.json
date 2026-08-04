@@ -28,24 +28,14 @@
       "title": "Experience",
       "data": {
         "1": {
-          "company": "TechCorp Solutions",
-          "role": "リードソリューションズエンジニア",
-          "description": "エンタープライズWebアプリケーションのアーキテクチャ設計と開発をリード。ジュニア開発者の指導、技術的意思決定、スケーラブルなフルスタックソリューションの提供を担当。"
+          "company": "Yedda.AI",
+          "role": "ソフトウェアエンジニア",
+          "description": "30以上の相互接続されたリレーショナルテーブルを基盤とするカスタム価格エンジンを備えた、エンタープライズ向けのフルスタック見積システム「Pricing Module」を構築（React、Node.js、SQL Server）。Reactでタスク管理システムのCMSモジュール（Worker、Checker、Timeline、Template）を開発し、CCTV領域・ベクトル注釈によるAIカウンティング設定用の社内Angularツールも作成。"
         },
         "2": {
-          "company": "Digital Dynamics",
-          "role": "フルスタックデベロッパー",
-          "description": "複数の顧客向けWebアプリケーションの開発と保守を実施。RESTful APIの実装、データベースクエリの最適化、レスポンシブUIコンポーネントの構築を行う。"
-        },
-        "3": {
-          "company": "StartUp Labs",
-          "role": "フロントエンドデベロッパー",
-          "description": "SaaS製品向けのインタラクティブなユーザーインターフェースを構築。デザイナーと協力してピクセルパーフェクトなレスポンシブレイアウトとスムーズなアニメーションを実装。"
-        },
-        "4": {
-          "company": "WebAgency Pro",
-          "role": "ジュニアデベロッパー",
-          "description": "ECプラットフォームからコーポレートサイトまで、様々なWebプロジェクトに貢献。HTML、CSS、JavaScript、PHPの強固な基礎を習得。"
+          "company": "IT Department, Nha Trang University",
+          "role": "フロントエンド開発者",
+          "description": "大学の調査管理プラットフォームのフロントエンドを開発し、カスタマイズ可能な調査インターフェースを構築、REST APIを統合、フィードバック収集フローを改善しました。"
         }
       }
     },
@@ -54,8 +44,8 @@
       "title": "Projects",
       "data": {
         "1": {
-          "title": "CloudSync Dashboard",
-          "description": "DevOpsチーム向けのリアルタイムクラウド監視ダッシュボード。ライブメトリクス、アラート管理、インタラクティブなデータ可視化を提供。"
+          "title": "Clothing E-commerce Website",
+          "description": "商品検索・フィルタリング、ショッピングカート、VNPay決済を備えた衣料品ECプラットフォームのフロントエンド — Next.jsとTailwind CSSで構築し、MongoDB APIをバックエンドとし、3名のチームで開発。"
         },
         "2": {
           "title": "AI Content Studio",
@@ -79,15 +69,16 @@
       "backend": "Backend",
       "frontend": "Frontend",
       "title": "Skills",
-      "tools": "Tools & DevOps"
+      "tools": "ツール",
+      "ai_tools": "AI ツール"
     },
     "about": {
       "title": "私について",
       "name": "Hoang Dang Dao",
-      "text1": "私はHoang-Dang Daoと申します。シームレスなデジタル体験の構築に注力するソフトウェアエンジニアです。フルスタックアーキテクチャとインタラクティブデザインの確かな基盤を持ち、堅牢なロジックと洗練されたユーザーインターフェースの融合を専門としています。",
-      "text2": "私のアプローチは、技術的な正確さと現代的なデザイン美学を融合させ、コードの一行一行がユーザーにとって高速で直感的、かつアクセスしやすい体験に変換されることを確実にします。私は常にウェブ技術とインテリジェントシステムの交差点における課題を探求しています。",
+      "text1": "私はHoang-Dang Daoと申します。Webアプリケーション、社内ツール、エンタープライズソフトウェアシステムを構築してきた1年以上の経験を持つソフトウェアエンジニアです。拡張性の高いワークフローを設計し、フルスタック機能を開発し、バックエンドサービスを統合することで、複雑なビジネス要件を持続可能で信頼性の高いソフトウェアに変えています。",
+      "text2": "私は継続的な学習と、信頼性が高く効率的なシステムの構築に注力しています。エンタープライズバックエンドから洗練されたインターフェースまで、常に技術品質とユーザー体験のバランスを大切にしています。",
       "role": "現在の役割",
-      "role_val": "Lead Solutions Engineer",
+      "role_val": "Software Engineer",
       "location": "所在地",
       "location_val": "ベトナム / リモート",
       "status": "ステータス",

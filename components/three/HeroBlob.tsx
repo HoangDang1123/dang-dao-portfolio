@@ -5,6 +5,97 @@ import { Canvas, useFrame } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 
+// ============================================================
+// Hằng số & hình học logo (tính một lần ở module scope, KHÔNG
+// tạo lại mỗi frame như trước).
+// ============================================================
+
+// Kích thước backing canvas (giảm từ 512² để giảm công blur + upload)
+const LOGO_SIZE = 256
+const SCREEN_W = 512
+const SCREEN_H = 348
+
+// Tần suất redraw logo texture. 30 FPS là đủ cho glow pulse + viền chạy.
+const LOGO_INTERVAL = 1 / 30
+
+// Toạ độ logo trong không gian logic 512×512 (ctx được scale xuống 0.5)
+const LOGO_OUTER: ReadonlyArray<readonly [number, number]> = [
+  [72, 132],
+  [204, 132],
+  [256, 188],
+  [308, 132],
+  [440, 132],
+  [256, 388],
+]
+const LOGO_INNER: ReadonlyArray<readonly [number, number]> = [
+  [84, 142],
+  [208, 142],
+  [256, 194],
+  [304, 142],
+  [428, 142],
+  [256, 376],
+]
+// Tổng chu vi logo — dùng cho dash chạy quanh viền. Tính một lần.
+const LOGO_TOTAL = LOGO_OUTER.reduce((sum, a, i) => {
+  const b = LOGO_OUTER[(i + 1) % LOGO_OUTER.length]
+  return sum + Math.hypot(b[0] - a[0], b[1] - a[1])
+}, 0)
+
+// Vẽ logo lên ctx. Chỉ gọi khi thực sự cần redraw (throttle 30 FPS).
+function drawLogo(ctx: CanvasRenderingContext2D, texture: THREE.CanvasTexture, t: number) {
+  ctx.clearRect(0, 0, 512, 512)
+
+  // Glow động
+  const glow = 18 + Math.sin(t * 2) * 8
+  ctx.shadowColor = 'rgba(255,255,255,0.95)'
+  ctx.shadowBlur = glow
+
+  // ===== Logo to hơn =====
+  // Fill ngoài
+  ctx.fillStyle = '#f7fbff'
+  ctx.beginPath()
+  LOGO_OUTER.forEach(([x, y], i) => (i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y)))
+  ctx.closePath()
+  ctx.fill()
+
+  // Khoét giữa
+  ctx.shadowBlur = 0
+  ctx.fillStyle = '#070b12'
+  ctx.beginPath()
+  LOGO_INNER.forEach(([x, y], i) => (i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y)))
+  ctx.closePath()
+  ctx.fill()
+
+  // ===== Viền trắng chạy liên tục =====
+  ctx.strokeStyle = '#ffffff'
+  ctx.lineWidth = 20
+  ctx.lineJoin = 'round'
+  ctx.shadowBlur = glow
+  ctx.shadowColor = 'rgba(255,255,255,0.9)'
+
+  const dash = LOGO_TOTAL * 0.18
+  const gap = LOGO_TOTAL * 0.82
+  ctx.setLineDash([dash, gap])
+  ctx.lineDashOffset = -t * 240
+
+  ctx.beginPath()
+  LOGO_OUTER.forEach(([x, y], i) => (i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y)))
+  ctx.closePath()
+  ctx.stroke()
+
+  // Viền mờ nền
+  ctx.setLineDash([])
+  ctx.shadowBlur = 6
+  ctx.strokeStyle = 'rgba(255,255,255,0.28)'
+  ctx.lineWidth = 2
+  ctx.beginPath()
+  LOGO_OUTER.forEach(([x, y], i) => (i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y)))
+  ctx.closePath()
+  ctx.stroke()
+
+  texture.needsUpdate = true
+}
+
 export interface HeroBlobProps {
   size?: number
 }
@@ -25,12 +116,16 @@ function LaptopScene() {
     return () => obs.disconnect()
   }, [])
 
-  // 1. Tạo Canvas Texture chữ gradient kèm ảnh chân dung trên màn hình laptop
+  // 1. Tạo Canvas Texture chữ gradient kèm ảnh chân dung trên màn hình laptop.
+  //    Giảm từ 1024×696 → 512×348; toàn bộ toạ độ vẽ được scale bằng ctx.scale(0.5).
   const screenTexture = useMemo(() => {
     const canvas = document.createElement('canvas')
-    canvas.width = 1024
-    canvas.height = 696
+    canvas.width = SCREEN_W
+    canvas.height = SCREEN_H
     const ctx = canvas.getContext('2d')!
+
+    // Vẽ trong không gian 1024×696, tự scale xuống 512×348.
+    ctx.scale(SCREEN_W / 1024, SCREEN_H / 696)
 
     ctx.fillStyle = '#0b0b1e'
     ctx.fillRect(0, 0, 1024, 696)
@@ -63,6 +158,29 @@ function LaptopScene() {
 
     return texture
   }, [])
+
+  // 1b. Logo chữ V trên mặt sau màn hình.
+  //     Animation được gộp vào useFrame (throttle 30 FPS) — KHÔNG còn rAF riêng.
+  const logo = useMemo(() => {
+    const canvas = document.createElement('canvas')
+    canvas.width = LOGO_SIZE
+    canvas.height = LOGO_SIZE
+    const ctx = canvas.getContext('2d')!
+
+    // Vẽ trong không gian 512×512, tự scale xuống 256×256.
+    ctx.scale(LOGO_SIZE / 512, LOGO_SIZE / 512)
+
+    const texture = new THREE.CanvasTexture(canvas)
+    texture.colorSpace = THREE.SRGBColorSpace
+
+    const draw = (t: number) => drawLogo(ctx, texture, t)
+    draw(0) // vẽ frame đầu ngay, tránh màn hình trống khi mount
+
+    return { texture, draw }
+  }, [])
+
+  // Bộ tích luỹ để throttle redraw logo ~30 FPS
+  const logoAccum = useRef(0)
 
   // 2. Định hình cấu trúc hình học và lưới phím (Keyboard Grid)
   const { screen, screenEdges, base, baseEdges, panel, keyboardLines, trackpadLines } = useMemo(() => {
@@ -116,12 +234,22 @@ function LaptopScene() {
     }
   }, [])
 
-  // 3. Tự động xoay chậm quanh trục Y
-  useFrame(({ clock }) => {
-    const t = clock.getElapsedTime()
+  // 3. MỘT render loop duy nhất: xoay laptop + redraw logo (30 FPS).
+  //    Không còn requestAnimationFrame riêng cho logo.
+  useFrame((state, delta) => {
+    const t = state.clock.getElapsedTime()
+
+    // Tự động xoay chậm quanh trục Y + bob lên xuống
     if (groupRef.current) {
       groupRef.current.rotation.y = t * 0.12
       groupRef.current.position.y = Math.sin(t * 0.4) * 0.04
+    }
+
+    // Redraw logo chỉ 30 lần/giây, và chỉ upload texture lên GPU khi thực sự vẽ
+    logoAccum.current += delta
+    if (logoAccum.current >= LOGO_INTERVAL) {
+      logoAccum.current %= LOGO_INTERVAL
+      logo.draw(t)
     }
   })
 
@@ -155,12 +283,25 @@ function LaptopScene() {
         <mesh geometry={panel} position={[0, 0.9, 0.026]}>
           <meshBasicMaterial map={screenTexture} />
         </mesh>
+        <mesh
+          position={[0, 0.9, -0.026]}
+          rotation={[0, Math.PI, 0]}
+        >
+          <planeGeometry args={[0.55, 0.55]} />
+          <meshBasicMaterial
+            map={logo.texture}
+            color={neonColor}
+            transparent
+            side={THREE.DoubleSide}
+            depthWrite={false}
+          />
+        </mesh>
       </group>
     </group>
   )
 }
 
-export function HeroBlob({ size = 700 }: HeroBlobProps) {
+export function HeroBlob({ size }: HeroBlobProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const [isVisible, setIsVisible] = useState(true)
 
@@ -176,9 +317,15 @@ export function HeroBlob({ size = 700 }: HeroBlobProps) {
   }, [])
 
   return (
-    <div ref={containerRef} style={{ width: size, height: size, position: 'relative', overflow: 'hidden' }}>
+    <div
+      ref={containerRef}
+      className={`relative aspect-square overflow-hidden ${size
+        ? ''
+        : 'mx-auto w-[min(82vw,340px)] sm:w-[min(64vw,460px)] md:w-[min(56vw,560px)] lg:mx-0 lg:w-[min(46vw,660px)] xl:w-[700px]'
+        }`}
+      style={size ? { width: size, height: size } : undefined}
+    >
       <Canvas
-        // ĐIỀU CHỈNH QUAN TRỌNG:
         // - Nâng position.z lên 5.6 (lùi camera xa ra sau để mở rộng khoảng trống xung quanh vật thể).
         // - Nâng position.y lên 1.2 (nhìn từ trên xuống nhiều hơn giúp thấy rõ tổng quan phần bàn phím).
         // - Giảm fov xuống 32 để thu gọn góc ống kính, tránh làm mô hình bị biến dạng tiêu cự khi kéo xa.
@@ -187,13 +334,14 @@ export function HeroBlob({ size = 700 }: HeroBlobProps) {
         frameloop={isVisible ? 'always' : 'never'}
         gl={{ antialias: false, powerPreference: 'high-performance' }}
       >
-        <ambientLight intensity={0.9} />
+        {/* Tất cả material là meshBasicMaterial/lineBasicMaterial nên không cần light */}
 
         <LaptopScene />
 
         <OrbitControls
           enableZoom={true}            // Cho phép người dùng cuộn phóng to/thu nhỏ nếu cần nhìn gần hơn
           enablePan={false}            // Khóa pan camera, giữ laptop ở giữa tâm
+          enableDamping={false}        // Tắt damping — không cần vì không có animation quán tính
           minPolarAngle={0.1}          // Giới hạn góc nhìn cao nhất
           maxPolarAngle={Math.PI / 2}  // Giới hạn góc nhìn thấp nhất (ngang mặt bàn)
           makeDefault

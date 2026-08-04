@@ -28,24 +28,14 @@
       "title": "Experience",
       "data": {
         "1": {
-          "company": "TechCorp Solutions",
-          "role": "리드 솔루션즈 엔지니어",
-          "description": "엔터프라이즈 웹 애플리케이션의 아키텍처 및 개발을 주도합니다. 주니어 개발자 멘토링, 기술 의사 결정, 확장 가능한 풀스택 솔루션 제공을 담당합니다."
+          "company": "Yedda.AI",
+          "role": "소프트웨어 엔지니어",
+          "description": "30개 이상의 연결된 관계형 테이블 위에 맞춤형 가격 엔진을 갖춘 풀스택 견적 시스템인 기업용 Pricing Module을 구축했습니다(React, Node.js, SQL Server). React로 업무 관리 시스템의 CMS 모듈(Worker, Checker, Timeline, Template)을 개발하고, CCTV 영역·벡터 주석을 통한 AI 카운팅 설정을 위한 내부 Angular 도구를 만들었습니다."
         },
         "2": {
-          "company": "Digital Dynamics",
-          "role": "풀스택 개발자",
-          "description": "여러 고객 대상 웹 애플리케이션을 개발하고 유지보수했습니다. RESTful API 구현, 데이터베이스 쿼리 최적화, 반응형 UI 컴포넌트 구축을 수행했습니다."
-        },
-        "3": {
-          "company": "StartUp Labs",
+          "company": "IT Department, Nha Trang University",
           "role": "프론트엔드 개발자",
-          "description": "SaaS 제품을 위한 인터랙티브 사용자 인터페이스를 구축했습니다. 디자이너와 협력하여 픽셀 완벽한 반응형 레이아웃과 부드러운 애니메이션을 구현했습니다."
-        },
-        "4": {
-          "company": "WebAgency Pro",
-          "role": "주니어 개발자",
-          "description": "전자상거래 플랫폼부터 기업 웹사이트까지 다양한 웹 프로젝트에 기여했습니다. HTML, CSS, JavaScript, PHP에 대한 탄탄한 기초를 다졌습니다."
+          "description": "대학교 설문 관리 플랫폼의 프론트엔드를 개발하며 맞춤형 설문 인터페이스를 만들고 REST API를 통합했으며 피드백 수집 프로세스를 개선했습니다."
         }
       }
     },
@@ -54,8 +44,8 @@
       "title": "Projects",
       "data": {
         "1": {
-          "title": "CloudSync Dashboard",
-          "description": "DevOps 팀을 위한 실시간 클라우드 모니터링 대시보드로, 실시간 메트릭, 알림 관리 및 인터랙티브 데이터 시각화를 제공합니다."
+          "title": "Clothing E-commerce Website",
+          "description": "상품 검색·필터링, 장바구니, VNPay 결제를 지원하는 의류 이커머스 플랫폼의 프론트엔드입니다 — Next.js와 Tailwind CSS로 구축하고 MongoDB API를 연동했으며, 3인 팀으로 진행했습니다."
         },
         "2": {
           "title": "AI Content Studio",
@@ -79,15 +69,16 @@
       "backend": "Backend",
       "frontend": "Frontend",
       "title": "Skills",
-      "tools": "Tools & DevOps"
+      "tools": "도구",
+      "ai_tools": "AI 도구"
     },
     "about": {
       "title": "소개",
       "name": "Hoang Dang Dao",
-      "text1": "저는 Hoang Dang Dao입니다. 완벽한 디지털 경험을 구축하는 데 전념하는 소프트웨어 엔지니어입니다. 풀스택 아키텍처와 인터랙티브 디자인에 대한 탄탄한 기반을 바탕으로, 강력한 로직과 세련된 사용자 인터페이스를 결합하는 것을 전문으로 합니다.",
-      "text2": "제 접근 방식은 기술적 정밀성과 현대적인 디자인 미학을 조화롭게 결합하여 모든 코드 라인이 사용자에게 빠르고 직관적이며 접근 가능한 경험으로 전환되도록 보장합니다. 저는 항상 웹 기술과 지능형 시스템의 교차점에서 새로운 도전을 찾고 있습니다.",
+      "text1": "저는 Hoang Dang Dao입니다. 웹 애플리케이션, 내부 도구, 기업용 소프트웨어 시스템을 구축한 지 1년 이상의 경험을 가진 소프트웨어 엔지니어입니다. 확장 가능한 워크플로우를 설계하고 풀스택 기능을 개발하며 백엔드 서비스를 통합하여 복잡한 비즈니스 요구사항을 유지보수하기 쉽고 안정적인 소프트웨어로 만듭니다.",
+      "text2": "저는 지속적인 학습과 안정적이고 효율적인 시스템 구축에 전념합니다. 기업용 백엔드부터 세련된 인터페이스까지, 기술적 품질과 사용자 경험의 균형을 항상 유지합니다.",
       "role": "현재 역할",
-      "role_val": "Lead Solutions Engineer",
+      "role_val": "Software Engineer",
       "location": "위치",
       "location_val": "베트남 / 원격",
       "status": "상태",
