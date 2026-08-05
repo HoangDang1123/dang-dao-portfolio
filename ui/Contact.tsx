@@ -37,8 +37,8 @@ export default function Contact() {
               <ContactInfoCard
                 icon={<EmailIcon className="h-5 w-5" />}
                 label={t('contact.info.email')}
-                value="daohoangdang1123@gmail.com"
-                href="mailto:daohoangdang1123@gmail.com"
+                value="dangdao.working1123@gmail.com"
+                href="mailto:dangdao.working1123@gmail.com"
               />
               <ContactInfoCard
                 icon={<LinkedInIcon className="h-5 w-5" />}
