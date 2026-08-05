@@ -156,3 +156,48 @@ html::-webkit-scrollbar {
 .animate-flicker {
  animation: flicker 1.1s ease-in-out infinite;
 }
+
+/* ── Honeycomb hexagon animations ── */
+
+.hex-hover-lift {
+ transition: transform 0.2s ease, z-index 0s;
+}
+.hex-hover-lift:hover {
+ transform: scale(1.05);
+ z-index: 30;
+}
+.hex-hover-lift:hover .hex-glow-layer {
+ opacity: 1;
+}
+
+@keyframes hex-pulse {
+ 0%, 100% {
+  filter: drop-shadow(0 0 6px var(--neon-glow)) drop-shadow(0 0 14px var(--neon-glow));
+ }
+ 50% {
+  filter: drop-shadow(0 0 12px var(--neon-glow)) drop-shadow(0 0 28px var(--neon-glow));
+ }
+}
+
+@keyframes hex-select-ring {
+ 0% {
+  opacity: 0.3;
+  transform: scale(1);
+ }
+ 50% {
+  opacity: 0.7;
+  transform: scale(1.04);
+ }
+ 100% {
+  opacity: 0.3;
+  transform: scale(1);
+ }
+}
+
+.hex-center-pulse {
+ animation: hex-pulse 3s ease-in-out infinite;
+}
+
+.hex-selected-ring {
+ animation: hex-select-ring 2s ease-in-out infinite;
+}
