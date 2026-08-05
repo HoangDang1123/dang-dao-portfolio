@@ -58,6 +58,10 @@
         "4": {
           "title": "NTU Review Hub",
           "description": "أداة CLI لإنتاجية المطورين تعمل على أتمتة سير عمل git، وهيكلة المشاريع، وخطوط النشر مع إضافات قابلة للتخصيص."
+        },
+        "5": {
+          "title": "Reading Book App",
+          "description": "تطبيق Android للتصفح البحث وإدارة الكتب مع المصادقة، الكتالوج، التصنيف حسب الفئة، وواجهة mobile-first حديثة."
         }
       }
     },
@@ -76,7 +80,7 @@
       "role": "الدور الحالي",
       "role_val": "Software Engineer",
       "location": "الموقع",
-      "location_val": "فيتنام / عن بُعد",
+      "location_val": "هو تشي منه / عن بُعد",
       "status": "الحالة",
       "status_val": "مفتوح للتعاون"
     }

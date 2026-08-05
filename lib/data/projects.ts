@@ -5,6 +5,7 @@ export interface ProjectEntry {
   repoUrl?: string
   /** Project preview image — drop the matching file into public/image/projects/, e.g. /image/projects/1.png */
   image?: string
+  images?: string[]
 }
 
 export const projects: ProjectEntry[] = [
@@ -59,4 +60,19 @@ export const projects: ProjectEntry[] = [
     repoUrl: 'https://github.com/HoangDang1123/ntu-review-hub',
     image: '/image/projects/ntu-review-hub.png',
   },
+  {
+    id: '5',
+    technologies: [
+      'Java',
+      'Android Studio',
+      'Firebase',
+      'Material Design',
+    ],
+    repoUrl: 'https://github.com/HoangDang1123/MobileProgramming_Project_BookApp',
+    images: [
+      '/image/projects/book-app-3.png',
+      '/image/projects/book-app-1.png',
+      '/image/projects/book-app-2.png',
+    ],
+  }
 ]

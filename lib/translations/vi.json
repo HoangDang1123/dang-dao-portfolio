@@ -63,6 +63,10 @@
         "4": {
           "title": "NTU Review Hub",
           "description": "Công cụ CLI tăng năng suất lập trình viên tự động hóa quy trình git, tạo dự án mới và triển khai với plugin tùy chỉnh."
+        },
+        "5": {
+          "title": "Reading Book App",
+          "description": "Ứng dụng Android để duyệt, tìm kiếm và quản lý sách với xác thực, duyệt danh mục, lọc thể loại và giao diện mobile-first hiện đại."
         }
       }
     },
@@ -85,7 +89,7 @@
       "role": "Vai trò hiện tại",
       "role_val": "Software Engineer",
       "location": "Vị trí",
-      "location_val": "Việt Nam / Remote",
+      "location_val": "Hồ Chí Minh / Remote",
       "status": "Trạng thái",
       "status_val": "Sẵn sàng hợp tác"
     }

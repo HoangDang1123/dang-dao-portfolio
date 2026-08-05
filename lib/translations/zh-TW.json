@@ -58,6 +58,10 @@
         "4": {
           "title": "NTU Review Hub",
           "description": "一款開發者生產力CLI工具，透過可自訂外掛程式自動化git工作流、專案腳手架和部署流水線。"
+        },
+        "5": {
+          "title": "Reading Book App",
+          "description": "一款Android應用程式，支援書籍瀏覽、搜尋和管理，包含身份驗證、目錄瀏覽、分類篩選和現代化行動優先UI。"
         }
       }
     },
@@ -75,7 +79,7 @@
       "role": "當前職位",
       "role_val": "Software Engineer",
       "location": "位置",
-      "location_val": "越南 / 遠端",
+      "location_val": "胡志明市 / 遠端",
       "status": "狀態",
       "status_val": "開放合作"
     }

@@ -63,29 +63,47 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
   return (
     <div className="group relative h-full w-full transition-transform duration-300 ease-out hover:scale-[1.03]">
       <div className="relative flex h-full flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card-solid)] transition-[border-color,box-shadow] duration-200 ease-out hover:border-[var(--neon)] hover:shadow-[0_0_18px_var(--neon-glow)]">
-        <div className={`relative overflow-hidden bg-gradient-to-br ${PROJECT_GRADIENTS[index % PROJECT_GRADIENTS.length]}`}>
-          {project.image && (
+        {project.images && project.images.length > 0 ? (
+          <div className="flex items-center justify-center gap-3 p-4">
+            {project.images.slice(0, 3).map((src, i) => (
+              <div
+                key={i}
+                className="w-[28%] overflow-hidden rounded-2xl border border-white/10 bg-black/20 shadow-lg"
+              >
+                <img
+                  src={src}
+                  alt={`${t(`section.projects.data.${project.id}.title`)} screen ${i + 1}`}
+                  className="block w-full h-auto object-cover"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        ) : (
+          project.image && (
             <img
               src={project.image}
               alt={t(`section.projects.data.${project.id}.title`)}
               className="block w-full h-auto object-contain"
               loading="lazy"
             />
-          )}
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,var(--neon)_0%,transparent_70%)] opacity-10" />
-          <div
-            className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-            style={{
-              background: 'radial-gradient(circle at 50% 50%, rgba(255,255,255,0.08) 0%, transparent 60%)',
-            }}
-          />
-        </div>
+          )
+        )}
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,var(--neon)_0%,transparent_70%)] opacity-10" />
+        <div
+          className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+          style={{
+            background:
+              'radial-gradient(circle at 50% 50%, rgba(255,255,255,0.08) 0%, transparent 60%)',
+          }}
+        />
 
         <div className="flex flex-1 flex-col p-4 sm:p-5">
           <h3 className="mb-2 text-sm font-bold text-[var(--fg)] transition-colors duration-300 group-hover:text-[var(--neon)]">
             {t(`section.projects.data.${project.id}.title`)}
           </h3>
-          <p className="mb-4 text-xs leading-relaxed text-[var(--muted)]">
+          <p className="mb-4 line-clamp-4 text-xs leading-relaxed text-[var(--muted)] text-justify">
             {t(`section.projects.data.${project.id}.description`)}
           </p>
 

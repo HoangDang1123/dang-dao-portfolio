@@ -63,6 +63,10 @@
         "4": {
           "title": "NTU Review Hub",
           "description": "A developer productivity CLI tool that automates git workflows, project scaffolding, and deployment pipelines with customizable plugins."
+        },
+        "5": {
+          "title": "Reading Book App",
+          "description": "An Android app for browsing, searching, and managing books with authentication, catalog browsing, category filtering, and modern mobile-first UI."
         }
       }
     },
@@ -74,7 +78,7 @@
       "role": "Current Role",
       "role_val": "Software Engineer",
       "location": "Location",
-      "location_val": "Vietnam / Remote",
+      "location_val": "Ho Chi Minh / Remote",
       "status": "Status",
       "status_val": "Open to Collaborate"
     },

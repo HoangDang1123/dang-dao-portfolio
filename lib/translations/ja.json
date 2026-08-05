@@ -58,6 +58,10 @@
         "4": {
           "title": "NTU Review Hub",
           "description": "開発者向け生産性向上CLIツール。カスタマイズ可能なプラグインでgitワークフロー、プロジェクトスキャフォールディング、デプロイパイプラインを自動化。"
+        },
+        "5": {
+          "title": "Reading Book App",
+          "description": "認証、カタログ閲覧、カテゴリフィルタリング、モダンなモバイルファーストUIを備えた本の閲覧・検索・管理用Androidアプリ。"
         }
       }
     },
@@ -76,7 +80,7 @@
       "role": "現在の役割",
       "role_val": "Software Engineer",
       "location": "所在地",
-      "location_val": "ベトナム / リモート",
+      "location_val": "ホーチミン / リモート",
       "status": "ステータス",
       "status_val": "協業受付中"
     }
