@@ -41,6 +41,10 @@
  --neon-glow: rgba(15, 118, 110, 0.22);
  --neon-border: rgba(15, 118, 110, 0.18);
 
+ --tooltip-bg: rgba(255, 255, 255, 0.96);
+ --tooltip-fg: #1f2937;
+ --tooltip-border: rgba(15, 118, 110, 0.15);
+
  scrollbar-width: none;
  -ms-overflow-style: none;
  caret-color: var(--neon);
@@ -70,6 +74,10 @@
  --neon: #5eead4;
  --neon-glow: rgba(45, 212, 191, 0.35);
  --neon-border: rgba(45, 212, 191, 0.25);
+
+ --tooltip-bg: rgba(10, 20, 28, 0.92);
+ --tooltip-fg: #dffdf8;
+ --tooltip-border: rgba(45, 212, 191, 0.2);
 }
 
 body {

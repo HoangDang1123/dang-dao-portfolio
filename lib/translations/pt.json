@@ -13,19 +13,22 @@
     "hero": {
       "name": "Hoang Dang Dao",
       "body": "Criando aplicações web de alto desempenho e sistemas inteligentes. Especializado em design responsivo, backends robustos e interfaces de usuário elegantes.",
-      "title": "Hero",
+      "title": "Início",
       "greeting": "Olá, eu sou",
       "subtitle": "Desenvolvedor Full-stack",
       "cv": "Baixar CV",
+      "view_cv": "Ver meu CV",
       "roles": "Engenheiro Full Stack|Arquiteto de Soluções AI|Especialista em UI Interativa|Construtor de Sistemas Criativos"
     },
     "contact": {
-      "body": "Have a project in mind or just want to say hi? Drop me a message.",
-      "send": "Send Message",
-      "title": "Contact"
+      "body": "Tem um projeto em mente ou quer apenas dizer oi? Envie-me uma mensagem.",
+      "send": "Enviar mensagem",
+      "title": "Contato"
     },
     "experience": {
-      "title": "Experience",
+      "title": "Experiência",
+      "present": "Presente",
+      "view_more": "Ver mais",
       "data": {
         "1": {
           "company": "Yedda.AI",
@@ -40,8 +43,11 @@
       }
     },
     "projects": {
-      "coming": "More coming soon...",
-      "title": "Projects",
+      "coming": "Mais projetos em breve...",
+      "title": "Projetos",
+      "view_project": "Ver projeto",
+      "source_code": "Código-fonte",
+      "view_more": "Ver mais projetos",
       "data": {
         "1": {
           "title": "Clothing E-commerce Website",
@@ -49,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "Uma plataforma de geração de conteúdo com tecnologia de IA com suporte a múltiplos modelos, edição colaborativa e fluxos de trabalho de publicação automatizados."
+          "description": "Um site de portfólio pessoal 3D construído com Next.js, Three.js e Framer Motion, com animações interativas, suporte multilíngue e design responsivo moderno."
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "Um backend de e-commerce headless com gerenciamento de produtos, processamento de pagamentos, rastreamento de inventário e um painel de análise para comerciantes."
+          "description": "Uma ferramenta web para desenhar e configurar regiões de cobertura de câmeras CCTV em um Canvas HTML5 interativo, com pré-visualização em tempo real e capacidades de exportação."
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "Uma ferramenta CLI de produtividade para desenvolvedores que automatiza fluxos de trabalho git, scaffolding de projetos e pipelines de implantação com plugins personalizáveis."
+          "description": "Uma plataforma de avaliação para estudantes da Universidade de Nha Trang compartilharem e consultarem avaliações de cursos, construída com React e Firebase para dados em tempo real."
         },
         "5": {
           "title": "Reading Book App",
@@ -68,9 +74,17 @@
     "skills": {
       "backend": "Backend",
       "frontend": "Frontend",
-      "title": "Skills",
+      "title": "Habilidades",
       "tools": "Ferramentas",
-      "ai_tools": "Ferramentas de IA"
+      "languages": "Linguagens de programação",
+      "frameworks": "Frameworks & UI",
+      "databases": "Bancos de dados",
+      "ai_tools": "Ferramentas de IA",
+      "subtitle": "As tecnologias, ferramentas e práticas que utilizo para construir e entregar produtos.",
+      "click_hexagon": "Clique em um hexágono para ver os detalhes",
+      "about": "Sobre",
+      "key_features": "Principais recursos",
+      "related_tech": "Tecnologias relacionadas"
     },
     "about": {
       "title": "Sobre mim",
@@ -108,7 +122,7 @@
       "muted": "Link suave",
       "primary": "Link primário"
     },
-    "section": "ui components",
+    "section": "Componentes UI",
     "scroll": "Rolar"
   },
   "contact": {
@@ -131,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "Ir para a seção Sobre para saber mais",
+    "nav_experience": "Ver minha experiência profissional e histórico de trabalho",
+    "nav_projects": "Explorar os projetos que criei e contribuí",
+    "nav_skills": "Conhecer as tecnologias e ferramentas que utilizo",
+    "nav_contact": "Entrar em contato para oportunidades ou colaborações",
+    "theme": "Alternar entre tema claro, escuro ou do sistema",
+    "language": "Alterar o idioma da interface",
+    "mobile_menu": "Abrir o menu de navegação",
+    "download_cv": "Baixar meu currículo em PDF",
+    "view_cv": "Abrir e consultar meu currículo completo no navegador",
+    "scroll_down": "Rolar para baixo para explorar mais",
+    "about_role": "Minha função profissional atual",
+    "about_location": "Em Ho Chi Minh, disponível para trabalho remoto",
+    "about_status": "Aberto a novas colaborações e oportunidades",
+    "experience_current": "Cargo atual",
+    "tech_badge": "Tecnologias utilizadas nesta função",
+    "view_project": "Ver a demonstração ao vivo do projeto",
+    "source_code": "Ver o código-fonte no GitHub",
+    "project_card": "Clique para ver os detalhes do projeto",
+    "skill_hexagon": "Clique para ver detalhes desta habilidade",
+    "category_hexagon": "Centro principal desta categoria de habilidades",
+    "contact_email": "Enviar um e-mail diretamente",
+    "contact_linkedin": "Conectar comigo no LinkedIn",
+    "contact_github": "Ver meu perfil e repositórios no GitHub",
+    "send_message": "Enviar uma mensagem para entrar em contato",
+    "footer_logo": "Voltar ao topo da página"
   }
 }

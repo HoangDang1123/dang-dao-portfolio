@@ -3,8 +3,8 @@
     "text": "تم التصميم والتطوير بواسطة Hoang Dang Dao."
   },
   "nav": {
-    "about": "حول",
-    "contact": "اتصل",
+    "about": "نبذة عني",
+    "contact": "اتصل بي",
     "experience": "الخبرة",
     "projects": "المشاريع",
     "skills": "المهارات"
@@ -13,19 +13,22 @@
     "hero": {
       "name": "Hoang Dang Dao",
       "body": "بناء تطبيقات ويب عالية الأداء وأنظمة ذكية. التخصص في التصميم المتجاوب، والخلفيات القوية، وواجهات المستخدم الأنيقة.",
-      "title": "Hero",
+      "title": "الرئيسية",
       "greeting": "مرحباً، أنا",
       "subtitle": "مطور Full-stack",
       "cv": "تحميل السيرة الذاتية",
+      "view_cv": "عرض السيرة الذاتية",
       "roles": "مهندس Full Stack|مهندس حلول AI|أخصائي واجهات تفاعلية|مطور أنظمة إبداعية"
     },
     "contact": {
-      "body": "Have a project in mind or just want to say hi? Drop me a message.",
-      "send": "Send Message",
-      "title": "Contact"
+      "body": "لديك مشروع في ذهنك أو تريد فقط إلقاء التحية؟ أرسل لي رسالة.",
+      "send": "إرسال الرسالة",
+      "title": "تواصل معي"
     },
     "experience": {
-      "title": "Experience",
+      "title": "الخبرة",
+      "present": "حتى الآن",
+      "view_more": "عرض المزيد",
       "data": {
         "1": {
           "company": "Yedda.AI",
@@ -40,8 +43,11 @@
       }
     },
     "projects": {
-      "coming": "More coming soon...",
-      "title": "Projects",
+      "coming": "مزيد من المشاريع قريباً...",
+      "title": "المشاريع",
+      "view_project": "عرض المشروع",
+      "source_code": "الكود المصدري",
+      "view_more": "عرض المزيد من المشاريع",
       "data": {
         "1": {
           "title": "Clothing E-commerce Website",
@@ -49,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "منصة لتوليد المحتوى مدعومة بالذكاء الاصطناعي مع دعم نماذج متعددة، وتحرير تعاوني، وسير عمل نشر تلقائي."
+          "description": "موقع محفظة شخصية ثلاثي الأبعاد مبني باستخدام Next.js وThree.js وFramer Motion، مع رسوم متحركة تفاعلية ودعم متعدد اللغات وتصميم متجاوب عصري."
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "خلفية تجارة إلكترونية headless مع إدارة المنتجات، ومعالجة المدفوعات، وتتبع المخزون، ولوحة تحليلات التجار."
+          "description": "أداة ويب لرسم وتكوين مناطق تغطية كاميرات CCTV على Canvas HTML5 تفاعلية، مع معاينة فورية وقدرات تصدير."
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "أداة CLI لإنتاجية المطورين تعمل على أتمتة سير عمل git، وهيكلة المشاريع، وخطوط النشر مع إضافات قابلة للتخصيص."
+          "description": "منصة تقييمات لطلاب جامعة نا ترانغ لمشاركة وتصفح تقييمات المقررات، مبنية بـ React وFirebase للبيانات الفورية."
         },
         "5": {
           "title": "Reading Book App",
@@ -66,11 +72,19 @@
       }
     },
     "skills": {
-      "backend": "Backend",
-      "frontend": "Frontend",
-      "title": "Skills",
+      "backend": "الخلفية",
+      "frontend": "الواجهة الأمامية",
+      "title": "المهارات",
       "tools": "الأدوات",
-      "ai_tools": "أدوات الذكاء الاصطناعي"
+      "languages": "لغات البرمجة",
+      "frameworks": "أطر العمل والواجهات",
+      "databases": "قواعد البيانات",
+      "ai_tools": "أدوات الذكاء الاصطناعي",
+      "subtitle": "التقنيات والأدوات والممارسات التي أستخدمها لبناء وتسليم المنتجات.",
+      "click_hexagon": "انقر على سداسي لعرض التفاصيل",
+      "about": "نظرة عامة",
+      "key_features": "الميزات الرئيسية",
+      "related_tech": "التقنيات ذات الصلة"
     },
     "about": {
       "title": "عنّي",
@@ -108,12 +122,12 @@
       "muted": "رابط خافت",
       "primary": "رابط أساسي"
     },
-    "section": "ui components",
+    "section": "مكونات الواجهة",
     "scroll": "تمرير"
   },
   "contact": {
     "title": "تواصل معي",
-    "subtitle": "هل لديك مشروع في ذهنك أو تريد فقط إلقاء التحية؟ أرسل لي رسالة.",
+    "subtitle": "لديك مشروع في ذهنك أو تريد فقط إلقاء التحية؟ أرسل لي رسالة.",
     "form": {
       "name": "الاسم",
       "email": "البريد الإلكتروني",
@@ -131,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "انتقل إلى قسم «نبذة عني» لمعرفة المزيد",
+    "nav_experience": "عرض خبرتي المهنية ومسار عملي",
+    "nav_projects": "استكشف المشاريع التي قمت ببنائها أو المساهمة فيها",
+    "nav_skills": "اطلع على التقنيات والأدوات التي أستخدمها",
+    "nav_contact": "تواصل معي للفرص أو التعاون",
+    "theme": "التبديل بين السمة الفاتحة أو الداكنة أو النظام",
+    "language": "تغيير لغة الواجهة",
+    "mobile_menu": "فتح قائمة التنقل",
+    "download_cv": "تحميل سيرتي الذاتية بصيغة PDF",
+    "view_cv": "فتح ومراجعة سيرتي الذاتية الكاملة في المتصفح",
+    "scroll_down": "مرر لأسفل لاستكشاف المزيد",
+    "about_role": "دوري المهني الحالي",
+    "about_location": "في هو تشي منه، متاح للعمل عن بُعد",
+    "about_status": "متاح لفرص وتعاون جديد",
+    "experience_current": "المنصب الحالي",
+    "tech_badge": "التقنيات المستخدمة في هذا الدور",
+    "view_project": "عرض العرض الحي للمشروع",
+    "source_code": "عرض الكود المصدري على GitHub",
+    "project_card": "انقر لعرض تفاصيل المشروع",
+    "skill_hexagon": "انقر لعرض معلومات تفصيلية عن هذه المهارة",
+    "category_hexagon": "المركز الرئيسي لفئة المهارات هذه",
+    "contact_email": "أرسل لي بريدًا إلكترونيًا مباشرة",
+    "contact_linkedin": "تواصل معي على LinkedIn",
+    "contact_github": "عرض ملفي الشخصي ومستودعاتي على GitHub",
+    "send_message": "أرسل رسالة للتواصل",
+    "footer_logo": "العودة إلى أعلى الصفحة"
   }
 }

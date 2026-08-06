@@ -17,6 +17,7 @@
       "greeting": "Hi, I'm",
       "subtitle": "Full-stack Developer",
       "cv": "Download CV",
+      "view_cv": "View My CV",
       "roles": "Full Stack Engineer|AI Solutions Architect|Interactive UI Specialist|Creative System Builder"
     },
     "contact": {
@@ -54,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "An AI-powered content generation platform with multi-model support, collaborative editing, and automated publishing workflows."
+          "description": "A personal 3D portfolio website built with Next.js, Three.js, and Framer Motion, featuring interactive animations, multi-language support, and a modern responsive design."
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "A headless e-commerce backend with product management, payment processing, inventory tracking, and a merchant analytics panel."
+          "description": "A web-based tool for drawing and configuring CCTV camera coverage regions on an interactive HTML5 Canvas, with real-time preview and export capabilities."
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "A developer productivity CLI tool that automates git workflows, project scaffolding, and deployment pipelines with customizable plugins."
+          "description": "A review platform for Nha Trang University students to share and browse course reviews, built with React and Firebase for real-time data."
         },
         "5": {
           "title": "Reading Book App",
@@ -91,7 +92,11 @@
       "frameworks": "Frameworks & UI",
       "databases": "Databases",
       "ai_tools": "AI Tools",
-      "subtitle": "The technologies, tools, and practices I use to build and ship products."
+      "subtitle": "The technologies, tools, and practices I use to build and ship products.",
+      "click_hexagon": "Click a hexagon to view details",
+      "about": "About",
+      "key_features": "Key Features",
+      "related_tech": "Related Technologies"
     }
   },
   "site": {
@@ -140,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "Jump to the About section to learn more about my background",
+    "nav_experience": "View my professional experience and work history",
+    "nav_projects": "Explore the projects I've built and contributed to",
+    "nav_skills": "See the technologies and tools I work with",
+    "nav_contact": "Get in touch for opportunities or collaborations",
+    "theme": "Switch between light, dark, or system theme",
+    "language": "Change the interface language",
+    "mobile_menu": "Open the navigation menu",
+    "download_cv": "Download a copy of my resume in PDF format",
+    "view_cv": "Open and review my full resume in the browser",
+    "scroll_down": "Scroll down to explore more sections",
+    "about_role": "My current professional role",
+    "about_location": "Based in Ho Chi Minh City, available for remote work",
+    "about_status": "Currently open to new collaborations and opportunities",
+    "experience_current": "This is my current position",
+    "tech_badge": "Technology used in this role",
+    "view_project": "Visit the live demo of this project",
+    "source_code": "View the source code on GitHub",
+    "project_card": "Click to focus on this project",
+    "skill_hexagon": "Click to view detailed information about this skill",
+    "category_hexagon": "Central hub for this skill category",
+    "contact_email": "Send me an email directly",
+    "contact_linkedin": "Connect with me on LinkedIn",
+    "contact_github": "View my GitHub profile and repositories",
+    "send_message": "Send your message to get in touch",
+    "footer_logo": "Return to the top of the page"
   }
 }

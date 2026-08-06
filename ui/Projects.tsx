@@ -8,6 +8,7 @@ import { ExternalLink } from 'lucide-react'
 import { GitHubIcon } from '@/components/icons'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
+import { Tooltip } from '@/components/ui/Tooltip'
 
 const PROJECT_GRADIENTS = [
   'from-cyan-500/20 via-blue-500/20 to-violet-500/20',
@@ -109,37 +110,42 @@ function ProjectCard({ project, index }: { project: (typeof projects)[0]; index:
 
           <div className="flex flex-wrap gap-1.5 mb-4">
             {project.technologies.map((tech) => (
-              <span
-                key={tech}
-                className="rounded-md border border-[var(--neon-border)] bg-[var(--neon)]/5 px-2 py-0.5 text-[10px] font-medium text-[var(--neon)] transition-all duration-300 group-hover:border-[var(--neon)] group-hover:bg-[var(--neon)]/10"
-              >
-                {tech}
-              </span>
+              <Tooltip key={tech} content={t('tooltip.tech_badge')} side="top">
+                <span
+                  className="rounded-md border border-[var(--neon-border)] bg-[var(--neon)]/5 px-2 py-0.5 text-[10px] font-medium text-[var(--neon)] transition-all duration-300 group-hover:border-[var(--neon)] group-hover:bg-[var(--neon)]/10"
+                >
+                  {tech}
+                </span>
+              </Tooltip>
             ))}
           </div>
 
           <div className="mt-auto flex items-center gap-4">
             {project.liveUrl && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 text-xs font-medium text-[var(--neon)] transition-all duration-200 hover:gap-2.5 hover:text-[var(--accent-hover)]"
-              >
-                <ExternalLink size={12} />
-                {t('section.projects.view_project')}
-              </a>
+              <Tooltip content={t('tooltip.view_project')} side="top">
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 text-xs font-medium text-[var(--neon)] transition-all duration-200 hover:gap-2.5 hover:text-[var(--accent-hover)]"
+                >
+                  <ExternalLink size={12} />
+                  {t('section.projects.view_project')}
+                </a>
+              </Tooltip>
             )}
             {project.repoUrl && (
-              <a
-                href={project.repoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 text-xs text-[var(--muted)] transition-all duration-200 hover:gap-2.5 hover:text-[var(--neon)]"
-              >
-                <GitHubIcon className="h-3 w-3" />
-                {t('section.projects.source_code')}
-              </a>
+              <Tooltip content={t('tooltip.source_code')} side="top">
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 text-xs text-[var(--muted)] transition-all duration-200 hover:gap-2.5 hover:text-[var(--neon)]"
+                >
+                  <GitHubIcon className="h-3 w-3" />
+                  {t('section.projects.source_code')}
+                </a>
+              </Tooltip>
             )}
           </div>
         </div>

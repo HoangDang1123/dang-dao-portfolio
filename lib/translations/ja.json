@@ -13,19 +13,22 @@
     "hero": {
       "name": "Hoang Dang Dao",
       "body": "高性能なウェブアプリケーションとインテリジェントシステムを構築。レスポンシブデザイン、堅牢なバックエンド、洗練されたユーザーインターフェースを専門としています。",
-      "title": "Hero",
+      "title": "ヒーロー",
       "greeting": "こんにちは、私は",
       "subtitle": "フルスタック開発者",
       "cv": "CVをダウンロード",
+      "view_cv": "CVを見る",
       "roles": "フルスタックエンジニア|AIソリューションアーキテクト|インタラクティブUIスペシャリスト|クリエイティブシステムビルダー"
     },
     "contact": {
-      "body": "Have a project in mind or just want to say hi? Drop me a message.",
-      "send": "Send Message",
-      "title": "Contact"
+      "body": "プロジェクトのアイデアがありますか？それとも挨拶したいだけですか？メッセージをお送りください。",
+      "send": "メッセージを送信",
+      "title": "お問い合わせ"
     },
     "experience": {
-      "title": "Experience",
+      "title": "経歴",
+      "present": "現在",
+      "view_more": "もっと見る",
       "data": {
         "1": {
           "company": "Yedda.AI",
@@ -40,8 +43,11 @@
       }
     },
     "projects": {
-      "coming": "More coming soon...",
-      "title": "Projects",
+      "coming": "近日公開...",
+      "title": "プロジェクト",
+      "view_project": "プロジェクトを見る",
+      "source_code": "ソースコード",
+      "view_more": "もっと見る",
       "data": {
         "1": {
           "title": "Clothing E-commerce Website",
@@ -49,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "AIを活用したコンテンツ生成プラットフォーム。マルチモデルサポート、共同編集、自動公開ワークフローを備える。"
+          "description": "Next.js、Three.js、Framer Motionで構築された個人3Dポートフォリオサイト。インタラクティブアニメーション、多言語対応、モダンなレスポンシブデザインを実現。"
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "ヘッドレスECバックエンド。商品管理、決済処理、在庫追跡、マーチャント分析パネルを搭載。"
+          "description": "インタラクティブなHTML5 Canvas上でCCTVカメラのカバレッジ領域を描画・設定するWebベースツール。リアルタイムプレビューとエクスポート機能を搭載。"
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "開発者向け生産性向上CLIツール。カスタマイズ可能なプラグインでgitワークフロー、プロジェクトスキャフォールディング、デプロイパイプラインを自動化。"
+          "description": "芽庄大学の学生がコースレビューを共有・閲覧できるレビュープラットフォーム。ReactとFirebaseによるリアルタイムデータに対応。"
         },
         "5": {
           "title": "Reading Book App",
@@ -66,11 +72,19 @@
       }
     },
     "skills": {
-      "backend": "Backend",
-      "frontend": "Frontend",
-      "title": "Skills",
+      "backend": "バックエンド",
+      "frontend": "フロントエンド",
+      "title": "スキル",
       "tools": "ツール",
-      "ai_tools": "AI ツール"
+      "languages": "プログラミング言語",
+      "frameworks": "フレームワーク & UI",
+      "databases": "データベース",
+      "ai_tools": "AI ツール",
+      "subtitle": "プロダクトの構築とリリースに使用するテクノロジー、ツール、プラクティス。",
+      "click_hexagon": "六角形をクリックして詳細を表示",
+      "about": "概要",
+      "key_features": "主な機能",
+      "related_tech": "関連テクノロジー"
     },
     "about": {
       "title": "私について",
@@ -108,7 +122,7 @@
       "muted": "リンク（ミュート）",
       "primary": "リンク（プライマリ）"
     },
-    "section": "ui components",
+    "section": "UIコンポーネント",
     "scroll": "スクロール"
   },
   "contact": {
@@ -131,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "「概要」セクションに移動して、詳細を確認できます",
+    "nav_experience": "職務経歴と仕事の履歴を表示",
+    "nav_projects": "構築・貢献したプロジェクトを探索",
+    "nav_skills": "使用するテクノロジーとツールを確認",
+    "nav_contact": "お問い合わせ・コラボレーションのご相談はこちら",
+    "theme": "ライト・ダーク・システムテーマを切り替え",
+    "language": "インターフェースの言語を変更",
+    "mobile_menu": "ナビゲーションメニューを開く",
+    "download_cv": "履歴書のPDFをダウンロード",
+    "view_cv": "ブラウザで履歴書の全文を表示",
+    "scroll_down": "下にスクロールしてさらに探索",
+    "about_role": "現在の職務内容",
+    "about_location": "ホーチミン在住、リモートワーク可能",
+    "about_status": "新しいコラボレーション・機会を受け付けています",
+    "experience_current": "現在の職位です",
+    "tech_badge": "この職位で使用している技術",
+    "view_project": "プロジェクトのライブデモを見る",
+    "source_code": "GitHubでソースコードを確認",
+    "project_card": "クリックでプロジェクト詳細を表示",
+    "skill_hexagon": "クリックでスキルの詳細情報を表示",
+    "category_hexagon": "このスキルカテゴリの中心ハブ",
+    "contact_email": "メールで直接お問い合わせ",
+    "contact_linkedin": "LinkedInで繋がる",
+    "contact_github": "GitHubプロフィールとリポジトリを見る",
+    "send_message": "メッセージを送信してお問い合わせ",
+    "footer_logo": "ページの先頭に戻る"
   }
 }

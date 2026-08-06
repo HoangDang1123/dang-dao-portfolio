@@ -7,6 +7,7 @@ import { Menu, X } from 'lucide-react'
 import { ThemeSelector } from '../common/ThemeSelector'
 import { LanguageSelector } from '../common/LanguageSelector'
 import { Link } from '../ui/Link'
+import { Tooltip } from '../ui/Tooltip'
 import { useLanguage } from '@/hooks/useLanguage'
 import { useClickOutside } from '@/hooks/useClickOutside'
 
@@ -51,34 +52,41 @@ export function Header() {
 
                 <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-tight md:flex">
                     {NAV_ITEMS.map((item, i) => (
-                        <Link
-                            key={item}
-                            href={`#${item}`}
-                            variant="nav"
-                            size="md"
-                        >
-                            {t(`nav.${item}`)}
-                            {i < NAV_ITEMS.length - 1 && (
-                                <span className="ml-inline text-[var(--neon-border)]">·</span>
-                            )}
-                        </Link>
+                        <Tooltip key={item} content={t(`tooltip.nav_${item}`)} side="bottom">
+                            <Link
+                                href={`#${item}`}
+                                variant="nav"
+                                size="md"
+                            >
+                                {t(`nav.${item}`)}
+                                {i < NAV_ITEMS.length - 1 && (
+                                    <span className="ml-inline text-[var(--neon-border)]">·</span>
+                                )}
+                            </Link>
+                        </Tooltip>
                     ))}
                 </nav>
 
                 <div className="flex items-center gap-tight">
-                    <ThemeSelector />
-                    <LanguageSelector />
+                    <Tooltip content={t('tooltip.theme')} side="bottom">
+                        <ThemeSelector />
+                    </Tooltip>
+                    <Tooltip content={t('tooltip.language')} side="bottom">
+                        <LanguageSelector />
+                    </Tooltip>
                     <div ref={menuRef} className="relative md:hidden">
-                        <button
-                            type="button"
-                            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-                            aria-expanded={menuOpen}
-                            aria-controls="mobile-nav"
-                            onClick={() => setMenuOpen((v) => !v)}
-                            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--neon-border)] bg-[var(--accent-dim)] text-[var(--neon)] backdrop-blur-sm transition-all duration-300 hover:border-[var(--accent)] hover:shadow-[0_0_20px_4px_var(--neon-glow)]"
-                        >
-                            {menuOpen ? <X size={18} /> : <Menu size={18} />}
-                        </button>
+                        <Tooltip content={t('tooltip.mobile_menu')} side="bottom">
+                            <button
+                                type="button"
+                                aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+                                aria-expanded={menuOpen}
+                                aria-controls="mobile-nav"
+                                onClick={() => setMenuOpen((v) => !v)}
+                                className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[var(--neon-border)] bg-[var(--accent-dim)] text-[var(--neon)] backdrop-blur-sm transition-all duration-300 hover:border-[var(--accent)] hover:shadow-[0_0_20px_4px_var(--neon-glow)]"
+                            >
+                                {menuOpen ? <X size={18} /> : <Menu size={18} />}
+                            </button>
+                        </Tooltip>
 
                         {menuOpen && (
                             <nav

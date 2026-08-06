@@ -7,11 +7,26 @@ import { TypewriterText } from '@/components/common/TypewriterText'
 import { RotatingSubtitle } from '@/components/common/RotatingSubtitle'
 import { Reveal } from '@/components/common/Reveal'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
+import { Tooltip } from '@/components/ui/Tooltip'
 import { useLanguage } from '@/hooks/useLanguage'
-import { DownloadIcon } from 'lucide-react'
+import { DownloadIcon, EyeIcon } from 'lucide-react'
+import { useCallback } from 'react'
 
 export default function Hero() {
   const { t } = useLanguage()
+
+  const handleDownloadCV = useCallback(() => {
+    const link = document.createElement('a')
+    link.href = '/DaoHoangDang_SoftwareEngineer_CV.pdf'
+    link.download = 'DaoHoangDang_SoftwareEngineer_CV.pdf'
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
+  }, [])
+
+  const handleViewCV = useCallback(() => {
+    window.open('/DaoHoangDang_SoftwareEngineer_CV.pdf', '_blank')
+  }, [])
 
   return (
     <Section className="relative">
@@ -51,15 +66,30 @@ export default function Hero() {
           </p>
 
           <Reveal delay={7000} className="w-full sm:w-auto">
-            <Button
-              variant="primary"
-              size="lg"
-              onClick={() => window.open('/cv.pdf', '_blank')}
-              className='mt-card w-full text-base sm:w-auto sm:text-lg'
-            >
-              {t('section.hero.cv')}
-              <DownloadIcon />
-            </Button>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Tooltip content={t('tooltip.download_cv')} side="top">
+                <Button
+                  variant="primary"
+                  size="lg"
+                  onClick={handleDownloadCV}
+                  className='w-full text-base sm:w-auto sm:text-lg'
+                >
+                  {t('section.hero.cv')}
+                  <DownloadIcon />
+                </Button>
+              </Tooltip>
+              <Tooltip content={t('tooltip.view_cv')} side="top">
+                <Button
+                  variant="secondary"
+                  size="lg"
+                  onClick={handleViewCV}
+                  className='w-full text-base sm:w-auto sm:text-lg'
+                >
+                  {t('section.hero.view_cv')}
+                  <EyeIcon />
+                </Button>
+              </Tooltip>
+            </div>
           </Reveal>
 
           <Reveal delay={7500} className='mt-10 sm:mt-16 lg:mt-20'>

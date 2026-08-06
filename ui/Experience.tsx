@@ -6,6 +6,7 @@ import { useLanguage } from '@/hooks/useLanguage'
 import { experiences } from '@/lib/data/experience'
 import { Calendar, Building2 } from 'lucide-react'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
+import { Tooltip } from '@/components/ui/Tooltip'
 
 function formatDate(dateStr: string): string {
     const [year, month] = dateStr.split('-')
@@ -37,12 +38,13 @@ function CardBody({ entry }: { entry: (typeof experiences)[0] }) {
             </p>
             <div className="flex flex-wrap gap-1.5">
                 {entry.technologies.map((tech) => (
-                    <span
-                        key={tech}
-                        className="rounded-md border border-[var(--neon-border)] bg-[var(--neon)]/5 px-2 py-0.5 text-[10px] font-medium text-[var(--neon)] transition-all duration-300 group-hover:border-[var(--neon)] group-hover:bg-[var(--neon)]/10 group-hover:shadow-[0_0_8px_var(--neon-glow)]"
-                    >
-                        {tech}
-                    </span>
+                    <Tooltip key={tech} content={t('tooltip.tech_badge')} side="top">
+                        <span
+                            className="rounded-md border border-[var(--neon-border)] bg-[var(--neon)]/5 px-2 py-0.5 text-[10px] font-medium text-[var(--neon)] transition-all duration-300 group-hover:border-[var(--neon)] group-hover:bg-[var(--neon)]/10 group-hover:shadow-[0_0_8px_var(--neon-glow)]"
+                        >
+                            {tech}
+                        </span>
+                    </Tooltip>
                 ))}
             </div>
         </div>

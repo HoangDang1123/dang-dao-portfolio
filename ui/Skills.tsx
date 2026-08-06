@@ -14,6 +14,7 @@ import {
 import { Hexagon } from '@/components/skills/Hexagon'
 import { DetailPanel } from '@/components/skills/DetailPanel'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
+import { Tooltip } from '@/components/ui/Tooltip'
 
 /** Circumradius in px — 56 gives ~33% larger hexes than the original 42. */
 const R = 56
@@ -98,6 +99,7 @@ export default function Skills() {
                     selected={selected}
                     onSelect={setSelected}
                     categoryLabels={categoryLabels}
+                    t={t}
                   />
                 </div>
               </div>
@@ -123,6 +125,7 @@ export default function Skills() {
                     selected={selected}
                     onSelect={setSelected}
                     categoryLabels={categoryLabels}
+                    t={t}
                   />
                 </div>
               </div>
@@ -140,6 +143,7 @@ export default function Skills() {
                   selected={selected}
                   onSelect={setSelected}
                   categoryLabels={categoryLabels}
+                  t={t}
                 />
               </div>
             </div>
@@ -169,6 +173,7 @@ function HoneycombCanvas({
   selected,
   onSelect,
   categoryLabels,
+  t,
 }: {
   cells: HexCell[]
   bounds: { x: number; y: number; width: number; height: number }
@@ -177,6 +182,7 @@ function HoneycombCanvas({
   selected: Skill | null
   onSelect: (s: Skill) => void
   categoryLabels: Record<string, string>
+  t: (key: string) => string
 }) {
   /** Lookup table for quick skill access by id. */
   const skillMap = useMemo(() => {
@@ -200,11 +206,13 @@ function HoneycombCanvas({
               className="absolute"
               style={{ left: px - w / 2, top: py - h / 2 }}
             >
-              <Hexagon isCenter radius={R} categoryColor={CATEGORY_COLORS[cell.categoryId]}>
-                <span className="px-2 text-center text-[10px] font-bold uppercase leading-tight tracking-[0.12em] sm:text-[11px]" style={{ color: CATEGORY_COLORS[cell.categoryId] }}>
-                  {categoryLabels[cell.categoryId]}
-                </span>
-              </Hexagon>
+              <Tooltip content={t('tooltip.category_hexagon')} side="top">
+                <Hexagon isCenter radius={R} categoryColor={CATEGORY_COLORS[cell.categoryId]}>
+                  <span className="px-2 text-center text-[10px] font-bold uppercase leading-tight tracking-[0.12em] sm:text-[11px]" style={{ color: CATEGORY_COLORS[cell.categoryId] }}>
+                    {categoryLabels[cell.categoryId]}
+                  </span>
+                </Hexagon>
+              </Tooltip>
             </div>
           )
         }
@@ -221,22 +229,24 @@ function HoneycombCanvas({
             className="absolute"
             style={{ left: px - w / 2, top: py - h / 2 }}
           >
-            <Hexagon
-              radius={R}
-              isSelected={isSelected}
-              showRing={isSelected}
-              categoryColor={catColor}
-              onClick={() => onSelect(skill)}
-            >
-              <img
-                src={skill.image}
-                alt={skill.name}
-                className="mb-0.5 h-7 w-7 object-contain sm:h-8 sm:w-8"
-              />
-              <span className="max-w-[90%] truncate px-1 text-[8px] font-semibold leading-tight text-[#1e293b] sm:text-[9px]">
-                {skill.name}
-              </span>
-            </Hexagon>
+            <Tooltip content={t('tooltip.skill_hexagon')} side="top">
+              <Hexagon
+                radius={R}
+                isSelected={isSelected}
+                showRing={isSelected}
+                categoryColor={catColor}
+                onClick={() => onSelect(skill)}
+              >
+                <img
+                  src={skill.image}
+                  alt={skill.name}
+                  className="mb-0.5 h-7 w-7 object-contain sm:h-8 sm:w-8"
+                />
+                <span className="max-w-[90%] truncate px-1 text-[8px] font-semibold leading-tight text-[#1e293b] sm:text-[9px]">
+                  {skill.name}
+                </span>
+              </Hexagon>
+            </Tooltip>
           </div>
         )
       })}

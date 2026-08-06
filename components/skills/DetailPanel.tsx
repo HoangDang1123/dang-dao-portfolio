@@ -33,7 +33,7 @@ export function DetailPanel({ skill, categoryLabel }: DetailPanelProps) {
           {t('section.skills.subtitle')}
         </p>
         <p className="mt-1 text-xs text-[var(--muted)]">
-          Click a hexagon to view details
+          {t('section.skills.click_hexagon')}
         </p>
       </div>
     )
@@ -63,7 +63,7 @@ export function DetailPanel({ skill, categoryLabel }: DetailPanelProps) {
       {/* Description */}
       <div>
         <h4 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
-          About
+          {t('section.skills.about')}
         </h4>
         <p className="text-sm leading-relaxed text-[var(--fg)]">
           {skill.description}
@@ -73,7 +73,7 @@ export function DetailPanel({ skill, categoryLabel }: DetailPanelProps) {
       {/* Key Features */}
       <div>
         <h4 className="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
-          Key Features
+          {t('section.skills.key_features')}
         </h4>
         <ul className="space-y-1.5">
           {skill.features.map((feature, i) => (
@@ -88,7 +88,7 @@ export function DetailPanel({ skill, categoryLabel }: DetailPanelProps) {
       {/* Related Technologies */}
       <div className='mt-32'>
         <h4 className="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
-          Related Technologies
+          {t('section.skills.related_tech')}
         </h4>
         <div className="flex flex-wrap gap-1.5">
           {skill.relatedTech.map((tech, i) => (

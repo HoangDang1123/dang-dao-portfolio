@@ -13,10 +13,11 @@
     "hero": {
       "name": "Đào Hoàng Đăng",
       "body": "Xây dựng ứng dụng web hiệu năng cao và hệ thống thông minh. Chuyên về thiết kế responsive, backend mạnh mẽ và giao diện người dùng tinh tế.",
-      "title": "Giới thiệu",
+      "title": "Trang chủ",
       "greeting": "Xin chào, tôi là",
       "subtitle": "Full-stack Developer",
       "cv": "Tải CV",
+      "view_cv": "Xem CV",
       "roles": "Kỹ sư Full Stack|Kiến trúc sư Giải pháp AI|Chuyên gia Giao diện Tương tác|Nhà phát triển Hệ thống Sáng tạo"
     },
     "contact": {
@@ -54,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "Nền tảng tạo nội dung sử dụng AI với hỗ trợ đa mô hình, chỉnh sửa cộng tác và quy trình xuất bản tự động."
+          "description": "Trang portfolio cá nhân 3D xây dựng bằng Next.js, Three.js và Framer Motion, với hiệu ứng tương tác, hỗ trợ đa ngôn ngữ và thiết kế responsive hiện đại."
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "Backend thương mại điện tử headless với quản lý sản phẩm, xử lý thanh toán, theo dõi tồn kho và bảng phân tích cho người bán."
+          "description": "Công cụ web để vẽ và cấu hình vùng phủ sóng camera CCTV trên HTML5 Canvas tương tác, với xem trước thời gian thực và khả năng xuất dữ liệu."
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "Công cụ CLI tăng năng suất lập trình viên tự động hóa quy trình git, tạo dự án mới và triển khai với plugin tùy chỉnh."
+          "description": "Nền tảng đánh giá cho sinh viên Đại học Nha Trang chia sẻ và xem đánh giá khóa học, xây dựng với React và Firebase cho dữ liệu thời gian thực."
         },
         "5": {
           "title": "Reading Book App",
@@ -75,11 +76,15 @@
       "frontend": "Frontend",
       "title": "Kỹ năng",
       "tools": "Công cụ",
-      "languages": "Ngôn ngữ",
+      "languages": "Ngôn ngữ lập trình",
       "frameworks": "Framework & UI",
       "databases": "Cơ sở dữ liệu",
       "ai_tools": "Công cụ AI",
-      "subtitle": "Các công nghệ, kỹ năng và phương pháp tôi sử dụng để xây dựng sản phẩm."
+      "subtitle": "Các công nghệ, kỹ năng và phương pháp tôi sử dụng để xây dựng sản phẩm.",
+      "click_hexagon": "Nhấn vào hình lục giác để xem chi tiết",
+      "about": "Giới thiệu",
+      "key_features": "Tính năng chính",
+      "related_tech": "Công nghệ liên quan"
     },
     "about": {
       "title": "Giới thiệu",
@@ -117,7 +122,7 @@
       "muted": "Liên kết mờ",
       "primary": "Liên kết chính"
     },
-    "section": "ui components",
+    "section": "Thành phần UI",
     "scroll": "Cuộn"
   },
   "contact": {
@@ -140,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "Chuyển đến phần Giới thiệu để tìm hiểu thêm về tôi",
+    "nav_experience": "Xem kinh nghiệm làm việc và lịch sử nghề nghiệp",
+    "nav_projects": "Khám phá các dự án tôi đã xây dựng và đóng góp",
+    "nav_skills": "Xem các công nghệ và công cụ tôi sử dụng",
+    "nav_contact": "Liên hệ để hợp tác hoặc trao đổi cơ hội",
+    "theme": "Chuyển đổi giữa giao diện sáng, tối hoặc theo hệ thống",
+    "language": "Thay đổi ngôn ngữ giao diện",
+    "mobile_menu": "Mở menu điều hướng",
+    "download_cv": "Tải xuống bản PDF CV của tôi",
+    "view_cv": "Mở và xem toàn bộ CV trong trình duyệt",
+    "scroll_down": "Cuộn xuống để khám phá thêm",
+    "about_role": "Vai trò nghề nghiệp hiện tại của tôi",
+    "about_location": "Tại TP. Hồ Chí Minh, sẵn sàng làm việc từ xa",
+    "about_status": "Đang mở cho hợp tác và cơ hội mới",
+    "experience_current": "Đây là vị trí hiện tại của tôi",
+    "tech_badge": "Công nghệ sử dụng trong vị trí này",
+    "view_project": "Xem bản demo trực tuyến của dự án",
+    "source_code": "Xem mã nguồn trên GitHub",
+    "project_card": "Nhấn để xem chi tiết dự án",
+    "skill_hexagon": "Nhấn để xem thông tin chi tiết về kỹ năng này",
+    "category_hexagon": "Trung tâm cho danh mục kỹ năng này",
+    "contact_email": "Gửi email trực tiếp cho tôi",
+    "contact_linkedin": "Kết nối với tôi trên LinkedIn",
+    "contact_github": "Xem hồ sơ và kho lưu trữ GitHub của tôi",
+    "send_message": "Gửi tin nhắn để liên hệ",
+    "footer_logo": "Quay về đầu trang"
   }
 }

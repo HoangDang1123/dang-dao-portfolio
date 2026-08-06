@@ -13,19 +13,22 @@
     "hero": {
       "name": "Hoang Dang Dao",
       "body": "고성능 웹 애플리케이션과 지능형 시스템을 제작합니다. 반응형 디자인, 강력한 백엔드, 우아한 사용자 인터페이스를 전문으로 합니다.",
-      "title": "Hero",
+      "title": "헤로",
       "greeting": "안녕하세요, 저는",
       "subtitle": "풀스택 개발자",
       "cv": "CV 다운로드",
+      "view_cv": "이력서 보기",
       "roles": "풀스택 엔지니어|AI 솔루션 아키텍트|인터랙티브 UI 전문가|크리에이티브 시스템 빌더"
     },
     "contact": {
-      "body": "Have a project in mind or just want to say hi? Drop me a message.",
-      "send": "Send Message",
-      "title": "Contact"
+      "body": "프로젝트 아이디어가 있거나 인사하고 싶으신가요? 메시지를 남겨주세요.",
+      "send": "메시지 보내기",
+      "title": "연락처"
     },
     "experience": {
-      "title": "Experience",
+      "title": "경력",
+      "present": "현재",
+      "view_more": "더 보기",
       "data": {
         "1": {
           "company": "Yedda.AI",
@@ -40,8 +43,11 @@
       }
     },
     "projects": {
-      "coming": "More coming soon...",
-      "title": "Projects",
+      "coming": "곧 더 많은 프로젝트가 공개됩니다...",
+      "title": "프로젝트",
+      "view_project": "프로젝트 보기",
+      "source_code": "소스 코드",
+      "view_more": "더 보기",
       "data": {
         "1": {
           "title": "Clothing E-commerce Website",
@@ -49,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "AI 기반 콘텐츠 생성 플랫폼으로, 멀티모델 지원, 협업 편집 및 자동화된 게시 워크플로우를 갖추고 있습니다."
+          "description": "Next.js, Three.js, Framer Motion으로 구축된 개인 3D 포트폴리오 웹사이트입니다. 인터랙티브 애니메이션, 다국어 지원, 모던한 반응형 디자인을 갖추고 있습니다."
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "헤드리스 전자상거래 백엔드로, 제품 관리, 결제 처리, 재고 추적 및 판매자 분석 패널을 포함합니다."
+          "description": "인터랙티브 HTML5 Canvas에서 CCTV 카메라 커버리지 영역을 그리고 설정할 수 있는 웹 기반 도구입니다. 실시간 미리보기와 내보내기 기능을 제공합니다."
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "개발자 생산성 CLI 도구로, 사용자 정의 가능한 플러그인을 통해 git 워크플로우, 프로젝트 스캐폴딩 및 배포 파이프라인을 자동화합니다."
+          "description": "나트랑 대학교 학생들이 강좌 리뷰를 공유하고 열람할 수 있는 리뷰 플랫폼입니다. React와 Firebase로 구축되어 실시간 데이터를 지원합니다."
         },
         "5": {
           "title": "Reading Book App",
@@ -66,11 +72,19 @@
       }
     },
     "skills": {
-      "backend": "Backend",
-      "frontend": "Frontend",
-      "title": "Skills",
+      "backend": "백엔드",
+      "frontend": "프론트엔드",
+      "title": "기술",
       "tools": "도구",
-      "ai_tools": "AI 도구"
+      "languages": "프로그래밍 언어",
+      "frameworks": "프레임워크 & UI",
+      "databases": "데이터베이스",
+      "ai_tools": "AI 도구",
+      "subtitle": "제품을 구축하고 배포하는 데 사용하는 기술, 도구 및 방법론입니다.",
+      "click_hexagon": "육각형을 클릭하여 세부 정보를 확인하세요",
+      "about": "소개",
+      "key_features": "주요 기능",
+      "related_tech": "관련 기술"
     },
     "about": {
       "title": "소개",
@@ -108,7 +122,7 @@
       "muted": "링크 (뮤트)",
       "primary": "링크 (기본)"
     },
-    "section": "ui components",
+    "section": "UI 컴포넌트",
     "scroll": "스크롤"
   },
   "contact": {
@@ -131,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "소개 섹션으로 이동하여 배경 정보를 확인하세요",
+    "nav_experience": "경력 사항과 업무 이력을 확인하세요",
+    "nav_projects": "구축하고 기여한 프로젝트를 둘러보세요",
+    "nav_skills": "사용하는 기술과 도구를 확인하세요",
+    "nav_contact": "협업이나 기회에 대해 연락하세요",
+    "theme": "라이트, 다크, 시스템 테마를 전환합니다",
+    "language": "인터페이스 언어를 변경합니다",
+    "mobile_menu": "내비게이션 메뉴를 엽니다",
+    "download_cv": "이력서 PDF를 다운로드합니다",
+    "view_cv": "브라우저에서 전체 이력서를 열람합니다",
+    "scroll_down": "아래로 스크롤하여 더 많은 내용을 확인하세요",
+    "about_role": "현재 직무 역할",
+    "about_location": "호치민 거주, 원근무 가능",
+    "about_status": "새로운 협업과 기회를 수락하고 있습니다",
+    "experience_current": "현재 직위입니다",
+    "tech_badge": "이 직위에서 사용한 기술",
+    "view_project": "프로젝트 라이브 데모를 확인하세요",
+    "source_code": "GitHub에서 소스 코드를 확인하세요",
+    "project_card": "클릭하여 프로젝트 상세 정보를 확인하세요",
+    "skill_hexagon": "클릭하여 이 기술의 상세 정보를 확인하세요",
+    "category_hexagon": "이 기술 카테고리의 중앙 허브",
+    "contact_email": "이메일로 직접 연락하세요",
+    "contact_linkedin": "LinkedIn에서 연결하세요",
+    "contact_github": "GitHub 프로필과 저장소를 확인하세요",
+    "send_message": "메시지를 보내어 연락하세요",
+    "footer_logo": "페이지 상단으로 이동"
   }
 }

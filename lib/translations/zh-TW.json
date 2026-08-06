@@ -13,19 +13,22 @@
     "hero": {
       "name": "Hoang Dang Dao",
       "body": "打造高性能 Web 應用和智能系統。專注於響應式設計、強大的後端和優雅的用戶界面。",
-      "title": "Hero",
+      "title": "首頁",
       "greeting": "你好，我是",
       "subtitle": "全棧開發者",
       "cv": "下載履歷",
+      "view_cv": "檢視履歷",
       "roles": "全棧工程師|AI 解決方案架構師|互動式 UI 專家|創意系統構建者"
     },
     "contact": {
-      "body": "Have a project in mind or just want to say hi? Drop me a message.",
-      "send": "Send Message",
-      "title": "Contact"
+      "body": "有專案想法或只是想打個招呼？給我留言吧。",
+      "send": "傳送訊息",
+      "title": "聯絡我"
     },
     "experience": {
-      "title": "Experience",
+      "title": "工作經歷",
+      "present": "至今",
+      "view_more": "查看更多",
       "data": {
         "1": {
           "company": "Yedda.AI",
@@ -40,8 +43,11 @@
       }
     },
     "projects": {
-      "coming": "More coming soon...",
-      "title": "Projects",
+      "coming": "更多精彩專案即將推出...",
+      "title": "專案作品",
+      "view_project": "查看專案",
+      "source_code": "原始碼",
+      "view_more": "查看更多專案",
       "data": {
         "1": {
           "title": "Clothing E-commerce Website",
@@ -49,15 +55,15 @@
         },
         "2": {
           "title": "Dang Dao Portfolio",
-          "description": "一款AI驅動的內容生成平臺，支援多模型、協作編輯和自動化發布工作流。"
+          "description": "使用 Next.js、Three.js 和 Framer Motion 建構的個人3D作品集網站，具備互動動畫、多語言支援和現代化響應式設計。"
         },
         "3": {
           "title": "Draw CCTV Configuration Tool",
-          "description": "無頭電商後端，包含產品管理、付款處理、庫存追蹤和商家分析面板。"
+          "description": "基於 Web 的工具，用於在互動式 HTML5 Canvas 上繪製和設定 CCTV 攝影機覆蓋區域，支援即時預覽和資料匯出。"
         },
         "4": {
           "title": "NTU Review Hub",
-          "description": "一款開發者生產力CLI工具，透過可自訂外掛程式自動化git工作流、專案腳手架和部署流水線。"
+          "description": "為芽莊大學學生打造的課程評價平台，支援分享和瀏覽課程評價，基於 React 和 Firebase 實現即時資料。"
         },
         "5": {
           "title": "Reading Book App",
@@ -66,14 +72,23 @@
       }
     },
     "skills": {
-      "backend": "Backend",
-      "frontend": "Frontend",
-      "title": "Skills",
+      "backend": "後端",
+      "frontend": "前端",
+      "title": "技能",
       "tools": "工具",
-      "ai_tools": "AI 工具"
+      "languages": "程式語言",
+      "frameworks": "框架 & UI",
+      "databases": "資料庫",
+      "ai_tools": "AI 工具",
+      "subtitle": "我用來建構和交付產品的技術、工具與實踐。",
+      "click_hexagon": "點擊六邊形查看詳細資訊",
+      "about": "簡介",
+      "key_features": "主要特性",
+      "related_tech": "相關技術"
     },
     "about": {
       "title": "關於我",
+      "name": "Hoang Dang Dao",
       "text1": "我是 Hoang Dang Dao，一名擁有超過一年經驗的軟體工程師，專注於建構 Web 應用、內部工具與企業級軟體系統。我設計可擴展的工作流程、開發全棧功能並整合後端服務 — 將複雜的業務需求轉化為可維護、可靠的軟體。",
       "text2": "我致力於持續學習，並打造可靠、高效的系統。我的工作涵蓋企業後端與精緻的使用者介面，始終在技術品質與使用者體驗之間取得平衡。",
       "role": "當前職位",
@@ -107,7 +122,7 @@
       "muted": "連結（柔和）",
       "primary": "連結（主要）"
     },
-    "section": "ui components",
+    "section": "UI 元件",
     "scroll": "滾動"
   },
   "contact": {
@@ -130,5 +145,33 @@
       "linkedin": "LinkedIn",
       "github": "GitHub"
     }
+  },
+  "tooltip": {
+    "nav_about": "前往關於區塊了解更多背景資訊",
+    "nav_experience": "查看工作經歷與職業履歷",
+    "nav_projects": "瀏覽我開發和貢獻的專案",
+    "nav_skills": "了解我使用的技術和工具",
+    "nav_contact": "聯繫我洽談合作或機會",
+    "theme": "切換明亮、暗黑或系統主題",
+    "language": "變更介面語言",
+    "mobile_menu": "開啟導覽選單",
+    "download_cv": "下載我的履歷 PDF",
+    "view_cv": "在瀏覽器中開啟並檢視完整履歷",
+    "scroll_down": "向下捲動探索更多內容",
+    "about_role": "目前職位",
+    "about_location": "位於胡志明市，可遠端工作",
+    "about_status": "正在尋求新的合作與機會",
+    "experience_current": "這是我的現任職位",
+    "tech_badge": "該職位使用的技術",
+    "view_project": "查看專案線上展示",
+    "source_code": "在 GitHub 上查看原始碼",
+    "project_card": "點擊查看專案詳情",
+    "skill_hexagon": "點擊查看該技能的詳細資訊",
+    "category_hexagon": "該技能分類的中心樞紐",
+    "contact_email": "直接寄信給我",
+    "contact_linkedin": "在 LinkedIn 上與我連結",
+    "contact_github": "查看我的 GitHub 個人主頁和儲存庫",
+    "send_message": "傳送訊息與我聯絡",
+    "footer_logo": "返回頁面頂端"
   }
 }

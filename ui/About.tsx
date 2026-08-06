@@ -6,6 +6,7 @@ import { useLanguage } from '@/hooks/useLanguage'
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/common/Reveal'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
+import { Tooltip } from '@/components/ui/Tooltip'
 
 function BadgeCard({
   icon,
@@ -17,7 +18,7 @@ function BadgeCard({
   value: string
 }) {
   return (
-    <div className="group flex items-center gap-3 rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 transition-all duration-300 hover:border-[var(--neon)] hover:shadow-[0_0_20px_var(--neon-glow)]">
+    <div className="group flex w-full items-center gap-3 rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 transition-all duration-300 hover:border-[var(--neon)] hover:shadow-[0_0_20px_var(--neon-glow)]">
       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[var(--neon)]/10 text-[var(--neon)] ring-1 ring-[var(--neon-border)] transition-all duration-300 group-hover:bg-[var(--neon)]/20 group-hover:ring-[var(--neon)]">
         {icon}
       </span>
@@ -61,21 +62,27 @@ export default function About() {
             </p>
           </div>
           <div className="grid grid-cols-1 gap-3 pt-8 xs:grid-cols-2 sm:pt-10 md:grid-cols-3">
-            <BadgeCard
-              icon={<Briefcase size={16} />}
-              label={t('section.about.role')}
-              value={t('section.about.role_val')}
-            />
-            <BadgeCard
-              icon={<MapPin size={16} />}
-              label={t('section.about.location')}
-              value={t('section.about.location_val')}
-            />
-            <BadgeCard
-              icon={<Heart size={16} />}
-              label={t('section.about.status')}
-              value={t('section.about.status_val')}
-            />
+            <Tooltip content={t('tooltip.about_role')} side="top">
+              <BadgeCard
+                icon={<Briefcase size={16} />}
+                label={t('section.about.role')}
+                value={t('section.about.role_val')}
+              />
+            </Tooltip>
+            <Tooltip content={t('tooltip.about_location')} side="top">
+              <BadgeCard
+                icon={<MapPin size={16} />}
+                label={t('section.about.location')}
+                value={t('section.about.location_val')}
+              />
+            </Tooltip>
+            <Tooltip content={t('tooltip.about_status')} side="top">
+              <BadgeCard
+                icon={<Heart size={16} />}
+                label={t('section.about.status')}
+                value={t('section.about.status_val')}
+              />
+            </Tooltip>
           </div>
 
           <Reveal>

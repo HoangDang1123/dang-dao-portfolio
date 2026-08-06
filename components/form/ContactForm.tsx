@@ -5,6 +5,7 @@ import { FormField } from './FormField'
 import { useLanguage } from '@/hooks/useLanguage'
 import { CircleCheckBigIcon, LoaderCircleIcon, SendHorizonalIcon } from 'lucide-react'
 import { Button } from '../ui'
+import { Tooltip } from '../ui/Tooltip'
 
 export interface ContactFormData {
   name: string
@@ -102,24 +103,26 @@ export function ContactForm() {
       </div>
 
       <div className="flex flex-col items-center justify-center gap-4 pt-2 sm:flex-row">
-        <Button
-          type="submit"
-          disabled={sending}
-          className="flex px-6 py-3 active:translate-y-0 disabled:pointer-events-none disabled:opacity-50"
-        >
-          <span>{sending ? t('contact.form.sending') : t('contact.form.send')}</span>
-          <span>
-            {sending ? (
-              <span className="flex items-center gap-0.5">
-                <span className="animate-bounce [animation-delay:0ms]">.</span>
-                <span className="animate-bounce [animation-delay:200ms]">.</span>
-                <span className="animate-bounce [animation-delay:400ms]">.</span>
-              </span>
-            ) : (
-              <SendHorizonalIcon size={16} />
-            )}
-          </span>
-        </Button>
+        <Tooltip content={t('tooltip.send_message')} side="top">
+          <Button
+            type="submit"
+            disabled={sending}
+            className="flex px-6 py-3 active:translate-y-0 disabled:pointer-events-none disabled:opacity-50"
+          >
+            <span>{sending ? t('contact.form.sending') : t('contact.form.send')}</span>
+            <span>
+              {sending ? (
+                <span className="flex items-center gap-0.5">
+                  <span className="animate-bounce [animation-delay:0ms]">.</span>
+                  <span className="animate-bounce [animation-delay:200ms]">.</span>
+                  <span className="animate-bounce [animation-delay:400ms]">.</span>
+                </span>
+              ) : (
+                <SendHorizonalIcon size={16} />
+              )}
+            </span>
+          </Button>
+        </Tooltip>
 
         {success && (
           <div className="flex w-full items-center gap-2 rounded-xl border border-[var(--neon-border)] bg-[var(--accent-dim)] p-3 text-xs font-medium text-[var(--accent)] sm:w-auto">

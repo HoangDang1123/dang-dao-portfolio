@@ -20,7 +20,7 @@ export function ContactInfoCard({ icon, label, value, href, target, rel }: Conta
     <a
       href={href}
       {...externalProps}
-      className={`group flex max-w-[30rem] items-center gap-4 rounded-xl border border-[var(--neon-border)] bg-[var(--card)] p-4 shadow-sm backdrop-blur-sm transition-all hover:border-[var(--accent)] ${glow}`}
+      className={`group flex w-full max-w-[30rem] items-center gap-4 rounded-xl border border-[var(--neon-border)] bg-[var(--card)] p-4 shadow-sm backdrop-blur-sm transition-all hover:border-[var(--accent)] ${glow}`}
     >
       <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--neon-border)] bg-[var(--accent-dim)] text-[var(--accent)]">
         {icon}
