@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useRef, useEffect } from 'react'
 import { Section } from '@/components/ui/Section'
 import { Reveal } from '@/components/common/Reveal'
 import { useLanguage } from '@/hooks/useLanguage'
@@ -16,12 +16,9 @@ import { DetailPanel } from '@/components/skills/DetailPanel'
 import { ScrollIndicator } from '@/components/common/ScrollIndicator'
 import { Tooltip } from '@/components/ui/Tooltip'
 
-/** Circumradius in px — 56 gives ~33% larger hexes than the original 42. */
 const R = 56
-/** Intra-cluster gap between adjacent hex edges in px (tight honeycomb). */
 const GAP = 4
 
-/** Category accent colors — used for hex borders to visually separate clusters. */
 const CATEGORY_COLORS: Record<string, string> = {
   languages: '#3b82f6',
   frameworks: '#ef4444',
@@ -29,12 +26,12 @@ const CATEGORY_COLORS: Record<string, string> = {
   tools: '#facc15',
   ai_tools: '#8b5cf6',
 }
-const SCALE_SM = 0.45
-const SCALE_MD = 0.68
 
 export default function Skills() {
   const { t } = useLanguage()
   const [selected, setSelected] = useState<Skill | null>(null)
+  const boardRef = useRef<HTMLDivElement>(null)
+  const [boardWidth, setBoardWidth] = useState(0)
 
   const categoryLabels = useMemo(
     () => Object.fromEntries(skillCategories.map((c) => [c.id, t(c.labelKey)])),
@@ -54,19 +51,36 @@ export default function Skills() {
   const w = hexWidth(R)
   const h = hexHeight(R)
 
+  const scale = useMemo(() => {
+    if (boardWidth <= 0) return 0.5
+    return Math.min(1, boardWidth / bounds.width)
+  }, [boardWidth, bounds.width])
+
+  useEffect(() => {
+    const el = boardRef.current
+    if (!el) return
+
+    const ro = new ResizeObserver(([entry]) => {
+      setBoardWidth(entry.contentRect.width)
+    })
+    ro.observe(el)
+    setBoardWidth(el.clientWidth)
+    return () => ro.disconnect()
+  }, [])
+
   return (
     <Section id="skills" title={t('section.skills.title')}>
       <div className="mx-auto w-full max-w-[min(1600px,95vw)] flex-1">
-        <p className="mb-8 font-sans text-sm text-[var(--muted)]">
+        <p className="mb-6 text-xs text-[var(--muted)] sm:mb-8 sm:text-sm">
           {t('section.skills.subtitle')}
         </p>
 
         <Reveal>
           <div className="flex flex-col gap-6 xl:flex-row xl:items-start xl:gap-10">
 
-            {/* ── Honeycomb ── */}
-            <div className="relative flex-1 overflow-hidden">
-              {/* Subtle HUD grid */}
+            {/* ── Honeycomb board ── */}
+            <div ref={boardRef} className="relative flex-1 overflow-hidden">
+              {/* HUD grid background */}
               <div
                 className="pointer-events-none absolute inset-0 opacity-[0.03]"
                 style={{
@@ -78,17 +92,19 @@ export default function Skills() {
                 }}
               />
 
-              {/* Mobile (< sm) */}
               <div
-                className="flex sm:hidden"
-                style={{ height: bounds.height * SCALE_SM }}
+                className="mx-auto"
+                style={{
+                  width: bounds.width * scale,
+                  height: bounds.height * scale,
+                }}
               >
                 <div
                   className="origin-top-left"
                   style={{
                     width: bounds.width,
                     height: bounds.height,
-                    transform: `scale(${SCALE_SM})`,
+                    transform: `scale(${scale})`,
                   }}
                 >
                   <HoneycombCanvas
@@ -102,54 +118,11 @@ export default function Skills() {
                     t={t}
                   />
                 </div>
-              </div>
-
-              {/* Tablet (sm–xl) */}
-              <div
-                className="hidden sm:flex xl:hidden"
-                style={{ height: bounds.height * SCALE_MD }}
-              >
-                <div
-                  className="origin-top-left"
-                  style={{
-                    width: bounds.width,
-                    height: bounds.height,
-                    transform: `scale(${SCALE_MD})`,
-                  }}
-                >
-                  <HoneycombCanvas
-                    cells={cells}
-                    bounds={bounds}
-                    w={w}
-                    h={h}
-                    selected={selected}
-                    onSelect={setSelected}
-                    categoryLabels={categoryLabels}
-                    t={t}
-                  />
-                </div>
-              </div>
-
-              {/* Desktop (xl+) */}
-              <div
-                className="hidden xl:flex"
-                style={{ height: bounds.height }}
-              >
-                <HoneycombCanvas
-                  cells={cells}
-                  bounds={bounds}
-                  w={w}
-                  h={h}
-                  selected={selected}
-                  onSelect={setSelected}
-                  categoryLabels={categoryLabels}
-                  t={t}
-                />
               </div>
             </div>
 
             {/* ── Detail panel ── */}
-            <div className="w-full shrink-0 rounded-xl border border-[var(--border)] bg-[var(--card-solid)] p-5 sm:p-6 xl:h-[540px] xl:w-[380px] xl:overflow-y-auto">
+            <div className="w-full shrink-0 rounded-xl border border-[var(--border)] bg-[var(--card-solid)] p-4 sm:p-6 min-h-[280px] xl:h-[540px] xl:w-[380px] xl:overflow-y-auto">
               <DetailPanel skill={selected} categoryLabel={selectedCategoryLabel} />
             </div>
           </div>
@@ -162,8 +135,6 @@ export default function Skills() {
     </Section>
   )
 }
-
-/* ── Single honeycomb canvas — all hexagons on one continuous grid ── */
 
 function HoneycombCanvas({
   cells,
@@ -184,7 +155,6 @@ function HoneycombCanvas({
   categoryLabels: Record<string, string>
   t: (key: string) => string
 }) {
-  /** Lookup table for quick skill access by id. */
   const skillMap = useMemo(() => {
     const map = new Map<string, Skill>()
     for (const cat of skillCategories) {
@@ -217,7 +187,6 @@ function HoneycombCanvas({
           )
         }
 
-        // Skill hexagon
         const skill = cell.skillId ? skillMap.get(cell.skillId) : undefined
         if (!skill) return null
         const isSelected = selected?.id === skill.id

@@ -86,7 +86,7 @@ export function DetailPanel({ skill, categoryLabel }: DetailPanelProps) {
       </div>
 
       {/* Related Technologies */}
-      <div className='mt-32'>
+      <div>
         <h4 className="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
           {t('section.skills.related_tech')}
         </h4>

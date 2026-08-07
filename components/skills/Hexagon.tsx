@@ -43,12 +43,12 @@ export function Hexagon({
       {/* Selection ring */}
       {showRing && (
         <div
-          className="hex-selected-ring absolute z-0"
+          className="hex-selected-ring absolute inset-0 z-0"
           style={{
             clipPath: POINTY_TOP_CLIP,
-            inset: -5,
             background: categoryColor,
             opacity: 0.25,
+            transform: 'scale(1.12)',
           }}
         />
       )}
@@ -56,12 +56,12 @@ export function Hexagon({
       {/* Center pulse glow */}
       {isCenter && (
         <div
-          className="hex-center-pulse absolute z-0"
+          className="hex-center-pulse absolute inset-0 z-0"
           style={{
-            inset: -2,
             clipPath: POINTY_TOP_CLIP,
             background: categoryColor,
             opacity: 0.15,
+            transform: 'scale(1.04)',
           }}
         />
       )}
@@ -91,7 +91,7 @@ export function Hexagon({
           )}
 
           {/* Content */}
-          <div className="relative flex h-full flex-col items-center justify-center">
+          <div className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden p-1">
             {children}
           </div>
         </div>
